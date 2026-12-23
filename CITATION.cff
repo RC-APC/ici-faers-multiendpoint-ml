@@ -28,6 +28,8 @@ authors:
     email: "ruixu19911992@163.com"
 license: MIT
 repository-code: "https://github.com/RC-APC/ici-faers-multiendpoint-ml"
+doi: "10.5281/zenodo.25555218"
+url: "https://doi.org/10.5281/zenodo.25555218"
 keywords:
   - pharmacovigilance
   - immune checkpoint inhibitors
