@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-22",
+ "target_journal": "Therapeutic Advances in Drug Safety (SAGE; ISSN 2042-0986 / 2042-0994)",
+ "evidence_base": {
+  "author_guidelines": "https://journals.sagepub.com/author-instructions/taw",
+  "published_articles_checked": [
+   {
+    "pmid": "42621237",
+    "pmcid": "PMC13487121",
+    "role": "Report-level ARIA-E stratification; FAERS ML; 6-part structured abstract; 38 refs; 4 keywords"
+   },
+   {
+    "pmid": "42504271",
+    "pmcid": "PMC13401651",
+    "role": "ML risk stratification with temporal/prospective validation; 6-part structured abstract; 46 refs; 6 keywords"
+   },
+   {
+    "pmid": "43134743",
+    "pmcid": "PMC13830881",
+    "role": "FAERS ICI pharmacovigilance; 6-part structured abstract; 21 refs; 6 keywords"
+   },
+   {
+    "pmid": "43048232",
+    "pmcid": "PMC13775430",
+    "role": "AI/ML control plan in pharmacovigilance"
+   }
+  ],
+  "observed_abstract_words": [
+   327,
+   314,
+   323
+  ],
+  "observed_body_words": [
+   8550,
+   8142,
+   6943
+  ],
+  "observed_keywords": [
+   4,
+   6,
+   6
+  ],
+  "observed_references": [
+   38,
+   46,
+   21
+  ]
+ },
+ "format_applied": {
+  "title": "Concise 21-word title focused on mainline (removed fatal-toxicity headline and patient-end implication)",
+  "abstract": "6-part structured: Background, Objectives, Design, Methods, Results, Conclusion; 298 words incl. headings (292 excl. headings); SAGE TAW maximum 300 words; Registration not applicable (non-clinical-trial); keywords after abstract",
+  "keywords": "6 specific keywords after abstract",
+  "headings": "Unnumbered IMRaD + standalone Limitations, Conclusion, Supplemental Material, Acknowledgements, Author Contributions, Statements and Declarations, References",
+  "declarations": "SAGE structure: Acknowledgements -> Author Contributions -> Statements and Declarations (Ethical considerations; Consent to participate; Consent for publication; Declaration of conflicting interest; Funding statement; Data availability statement) + ORCID iD",
+  "references": "36 numbered Vancouver-style references in SAGE Vancouver style, after Statements and Declarations",
+  "plain_language_summary": "Separate SAGE submission-system file (~50-word title, ~300-word summary)",
+  "reporting_checklists": "TRIPOD+AI and READUS-PV"
+ },
+ "mainline": "One frozen 28-feature set discriminates eleven report-level ICI outcomes with endpoint-specific accuracy; GC-reporting strata modify primary-endpoint discrimination; reporter-controlled documentation counts carry a substantial, auditable share of the signal.",
+ "moved_out_of_main_text": [
+  {
+   "item": "Report-timing / time-to-report gradients, Wilson intervals, early-vs-late RR (n=50,091), Figure S3, timing-band model performance",
+   "from": [
+    "Abstract Results",
+    "Methods 2.6",
+    "Results 3.6",
+    "Discussion 4.4",
+    "Limitations"
+   ],
+   "to": "Supplemental Material 8 (full 8 sections + Tables 1-3); only pointer sentences remain in main text"
+  },
+  {
+   "item": "Detailed calibration diagnostics (calibration-in-the-large, slope, decile curve, time-ordered cross-fitting, Figure S1)",
+   "from": [
+    "Discussion 4.6 (entire section deleted)",
+    "Methods 2.5",
+    "Results 3.5"
+   ],
+   "to": "Supplemental Material 4; Results retains headline Brier 0.239 -> 0.042 and DCA net benefit"
+  },
+  {
+   "item": "Post-audit sensitivity analyses S5/S5b/S6/S7 and statistical conventions",
+   "from": [
+    "Methods 2.6",
+    "Results 3.6 prose"
+   ],
+   "to": "Supplemental Material 5; Table 3 retained in main text"
+  },
+  {
+   "item": "Key points bullet list (not a TRADS section)",
+   "from": [
+    "Main text"
+   ],
+   "to": "Removed; content covered by structured abstract and Plain Language Summary"
+  },
+  {
+   "item": "Figures/tables availability note and Supplemental Material 1 declaration pointer",
+   "from": [
+    "End of main text",
+    "Declarations"
+   ],
+   "to": "Moved to Supplemental Material section; Declarations written out inline"
+  },
+  {
+   "item": "Strengths paragraph duplicated in Principal findings",
+   "from": [
+    "Discussion 4.7"
+   ],
+   "to": "Removed"
+  }
+ ],
+ "validation": {
+  "references": 36,
+  "consecutive": true,
+  "cited_in_text": 36,
+  "uncited": [],
+  "invalid": [],
+  "body_words": 5712,
+  "abstract_words": 298,
+  "tables": 2,
+  "headings": 10,
+  "or_headers_updated": [
+   "SM1",
+   "SM4",
+   "SM7",
+   "SM8",
+   "SM9"
+  ],
+  "target_journal_residue": "SM1 Journal line changed from Drug Safety (Springer Nature) to Therapeutic Advances in Drug Safety (SAGE)",
+  "body_words_imrad_to_references": 6379,
+  "layout_r14": "Times New Roman 12 pt, double spacing, continuous line numbers, page numbers, three-line tables, references after Declarations, tables and legends each on new pages",
+  "supplemental_file_naming": "SAGE Supplemental Material 1-9 (no Online Resource residue)",
+  "abstract_words_excluding_labels": 292,
+  "abstract_labels": [
+   "Background",
+   "Objectives",
+   "Design",
+   "Methods",
+   "Results",
+   "Conclusion"
+  ],
+  "keywords_after_abstract": true,
+  "plain_language_summary_required_by_journal": true
+ },
+ "audit": {
+  "backticks_removed": true,
+  "reference_order_1_36": true,
+  "tables_three_line": true,
+  "figure_legends_after_references": true
+ },
+ "checks": {
+  "journal_supplemental_naming": "Online Resource -> Supplemental Material (SAGE / Therapeutic Advances in Drug Safety)",
+  "titles_and_descriptions_file": "02_Supplementary/Supplemental_Material_Titles_and_Descriptions.docx",
+  "safe_ici_mentions_in_main_text": 2,
+  "group_b_90_6_percent_composition_removed": true,
+  "endpoint_multiplicity_control": "paired bootstrap, 55 Holm-adjusted pairwise AUC comparisons; 33 significant",
+  "cross_database_jader_future_work_added": true,
+  "false_shap_table_pointer_removed": true
+ },
+ "abstract_check": {
+  "background_prior_ml_sentence_rewritten": "Prior pharmacovigilance machine learning addressed a single fatal immune-related adverse event (irAE) endpoint, not the full benefit–toxicity spectrum.",
+  "journal_abstract_heading_checked": "SAGE Therapeutic Advances in Drug Safety requires Background; Objectives; Design; Methods; Results; Conclusion; Registration (if applicable). 'Data Sources and Methods' reverted to 'Methods'.",
+  "registration_heading": "not applicable: retrospective pharmacovigilance modelling, no clinical trial",
+  "keywords_moved_after_abstract": true,
+  "plain_language_summary_draft": "05_Review_Response/Plain_Language_Summary_SAGE.md (46-word title, 300-word summary; for submission-system entry)"
+ },
+ "declarations_check": {
+  "sage_declarations_reordered": true,
+  "order": [
+   "Acknowledgements",
+   "Author Contributions",
+   "Statements and Declarations",
+   "References"
+  ],
+  "subheadings": [
+   "Ethical considerations",
+   "Consent to participate",
+   "Consent for publication",
+   "Declaration of conflicting interest",
+   "Funding statement",
+   "Data availability statement"
+  ],
+  "conflict_interest_standard_wording": true,
+  "sm1_internal_note_removed": true
+ }
+}

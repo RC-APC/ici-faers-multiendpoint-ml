@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and this repository."
+title: "Analysis code for report-level discrimination of multidimensional outcomes in immune checkpoint inhibitor pharmacovigilance"
+type: software
+authors:
+  - family-names: Ruan
+    given-names: Cong
+    affiliation: "Fudan University Shanghai Cancer Center Minhang Branch"
+  - family-names: Qian
+    given-names: JiaJia
+    affiliation: "Fudan University Shanghai Cancer Center Minhang Branch"
+  - family-names: Wang
+    given-names: Qiru
+    affiliation: "Fudan University Shanghai Cancer Center Minhang Branch"
+  - family-names: Ye
+    given-names: Ling
+    affiliation: "Fudan University Shanghai Cancer Center Minhang Branch"
+  - family-names: Du
+    given-names: Qiong
+    affiliation: "Fudan University Shanghai Cancer Center"
+  - family-names: Hu
+    given-names: WeiQiong
+    affiliation: "Fudan University Shanghai Cancer Center Minhang Branch"
+  - family-names: Xu
+    given-names: Rui
+    affiliation: "Fudan University Shanghai Cancer Center Minhang Branch"
+    orcid: "0009-0006-6397-8593"
+    email: "ruixu19911992@163.com"
+license: MIT
+keywords:
+  - pharmacovigilance
+  - immune checkpoint inhibitors
+  - FAERS
+  - glucocorticoids
+  - machine learning
+  - MedDRA
+  - temporal validation

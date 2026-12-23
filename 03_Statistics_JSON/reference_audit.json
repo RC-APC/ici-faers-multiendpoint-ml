@@ -1,0 +1,187 @@
+{
+ "n_references": 36,
+ "duplicate_numbers_found_in_previous_version": [
+  8,
+  9,
+  10,
+  11
+ ],
+ "previous_reference_entries": 15,
+ "in_text_citation_replacements": [
+  {
+   "anchor": "multiple malignancies, but their benefit",
+   "hits": 1
+  },
+  {
+   "anchor": "management of immune-related adverse eve",
+   "hits": 1
+  },
+  {
+   "anchor": "with signals of reduced survival in some",
+   "hits": 1
+  },
+  {
+   "anchor": "such as the FDA Adverse Event Reporting ",
+   "hits": 1
+  },
+  {
+   "anchor": "Disproportionality analyses can identify",
+   "hits": 1
+  },
+  {
+   "anchor": "indicating a non-specific reporting comp",
+   "hits": 1
+  },
+  {
+   "anchor": "Machine learning (ML) offers a complemen",
+   "hits": 1
+  },
+  {
+   "anchor": "demonstrating the value of report-derive",
+   "hits": 1
+  },
+  {
+   "anchor": "because random splits can be optimistic ",
+   "hits": 1
+  },
+  {
+   "anchor": "used SHAP analysis to characterise which",
+   "hits": 1
+  },
+  {
+   "anchor": "public openFDA drug-event endpoint",
+   "hits": 1
+  },
+  {
+   "anchor": "histogram-based gradient boosting (HGB) ",
+   "hits": 1
+  },
+  {
+   "anchor": "the Platt calibrator fitted later for th",
+   "hits": 1
+  },
+  {
+   "anchor": "the raw model probabilities are ranking ",
+   "hits": 1
+  },
+  {
+   "anchor": "An exploratory decision-curve analysis w",
+   "hits": 1
+  },
+  {
+   "anchor": "Two calibration statistics are reported ",
+   "hits": 1
+  },
+  {
+   "anchor": "endpoints were compared by observed co-r",
+   "hits": 1
+  },
+  {
+   "anchor": "consistent with a recent calibrated FAER",
+   "hits": 1
+  },
+  {
+   "anchor": "an independent 105-patient cohort",
+   "hits": 1
+  },
+  {
+   "anchor": "a geriatric lung-cancer irAE study used ",
+   "hits": 1
+  },
+  {
+   "anchor": "a temporal-external-validation study of ",
+   "hits": 1
+  }
+ ],
+ "pubmed_verified_doi_count": 24,
+ "pubmed_unindexed_doi": [
+  "10.1038/s41746-026-03273-2 (Crossref-registered npj Digital Medicine article, not yet indexed in PubMed/Europe PMC as of 22 December 2026)"
+ ],
+ "added_after_pubmed_search": [
+  {
+   "number": 31,
+   "pmid": "42186096",
+   "doi": "10.1186/s40959-026-00505-y",
+   "role": "PROBAST systematic review of ICI ML models; supports methodological-quality positioning"
+  },
+  {
+   "number": 32,
+   "pmid": "42290934",
+   "doi": "10.1093/jamiaopen/ooag094",
+   "role": "standardized de-duplicated ICI-FAERS irAE cohort (n=71,175); frames data curation as infrastructure"
+  }
+ ],
+ "reference_list_r13_snapshot": [
+  "Topalian SL, Hodi FS, Brahmer JR, et al. Safety, activity, and immune correlates of anti-PD-1 antibody in cancer. N Engl J Med. 2012;366(26):2443-2454. doi:10.1056/NEJMoa1200690.",
+  "Ramos-Casals M, Brahmer JR, Callahan MK, et al. Immune-related adverse events of checkpoint inhibitors. Nat Rev Dis Primers. 2020;6(1):38. doi:10.1038/s41572-020-0160-6.",
+  "Cain DW, Cidlowski JA. Immune regulation by glucocorticoids. Nat Rev Immunol. 2017;17(4):233-247. doi:10.1038/nri.2017.1.",
+  "Arbour KC, Mezquita L, Long N, et al. Impact of baseline steroids on efficacy of programmed cell death-1 and programmed death-ligand 1 blockade in patients with non-small-cell lung cancer. J Clin Oncol. 2018;36(28):2872-2878. doi:10.1200/JCO.2018.79.0006.",
+  "Ricciuti B, Dahlberg SE, Adeni A, et al. Immune checkpoint inhibitor outcomes for patients with non-small-cell lung cancer receiving baseline corticosteroids for palliative versus nonpalliative indications. J Clin Oncol. 2019;37(22):1927-1934. doi:10.1200/JCO.19.00189.",
+  "Wan G, Nguyen N, Lu C, et al. Systemic glucocorticoid immunosuppression and survival among immune checkpoint inhibitor recipients. JAMA Netw Open. 2026;9(5):e2614323. doi:10.1001/jamanetworkopen.2026.14323.",
+  "Petrelli F, Signorelli D, Ghidini M, et al. Association of steroids use with survival in patients treated with immune checkpoint inhibitors: a systematic review and meta-analysis. Cancers. 2020;12(3):546. doi:10.3390/cancers12030546.",
+  "Byron Y, Yegorova-Lee S, Tio M. Do corticosteroids affect immunotherapy efficacy in malignancy? A systematic review. Cancer Med. 2024;13(18):e70254. doi:10.1002/cam4.70254.",
+  "Van Buren I, Madison C, Kohn A, et al. Survival among veterans receiving steroids for immune-related adverse events after immune checkpoint inhibitor therapy. JAMA Netw Open. 2023;6(10):e2340695. doi:10.1001/jamanetworkopen.2023.40695.",
+  "U.S. Food and Drug Administration. openFDA: Drug Adverse Event API. Available from: https://open.fda.gov/apis/drug/event/ (accessed 21 December 2026).",
+  "Rothman KJ, Lanes S, Sacks ST. The reporting odds ratio and its advantages over the proportional reporting ratio. Pharmacoepidemiol Drug Saf. 2004;13(8):519-523. doi:10.1002/pds.1001.",
+  "Bate A, Lindquist M, Edwards IR, et al. A Bayesian neural network method for adverse drug reaction signal generation. Eur J Clin Pharmacol. 1998;54(4):315-321. doi:10.1007/s002280050466.",
+  "Fusaroli M, Salvo F, Begaud B, et al. The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): development and statement. Drug Saf. 2024;47(6):575-584. doi:10.1007/s40264-024-01421-9.",
+  "Fusaroli M, Salvo F, Begaud B, et al. READUS-PV: explanation and elaboration. Drug Saf. 2024;47(6):585-599. doi:10.1007/s40264-024-01423-7.",
+  "Fusaroli M, Sartori D, van Puijenbroek EP, et al. Charting and sidestepping the pitfalls of disproportionality analysis. Drug Saf. 2026;49(2):147-162. doi:10.1007/s40264-025-01604-y.",
+  "Bae JH, Baek YH, Lee JE, et al. Machine learning for detection of safety signals from spontaneous reporting system data: example of nivolumab and docetaxel. Front Pharmacol. 2021;11:602365. doi:10.3389/fphar.2020.602365.",
+  "Lee JE, Kim JH, Bae JH, et al. Detecting early safety signals of infliximab using machine learning algorithms in the Korea adverse event reporting system. Sci Rep. 2022;12:14869. doi:10.1038/s41598-022-18522-z.",
+  "Yan D, Lyu B, Yu J, et al. Decoding fatal toxic effects in checkpoint inhibitor therapy using real-world pharmacovigilance data and machine learning. Br J Pharmacol. 2026;183(2):364-378. doi:10.1111/bph.70195.",
+  "Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378.",
+  "Lundberg SM, Lee SI. A unified approach to interpreting model predictions. Adv Neural Inf Process Syst. 2017;30:4765-4774.",
+  "Friedman JH. Greedy function approximation: a gradient boosting machine. Ann Stat. 2001;29(5):1189-1232. doi:10.1214/aos/1013203451.",
+  "Platt JC. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. Adv Neural Inf Process Syst. 1999;12:461-467.",
+  "Niculescu-Mizil A, Caruana R. Predicting good probabilities with supervised learning. Proc 22nd Int Conf Mach Learn. 2005:625-632. doi:10.1145/1102351.1102430.",
+  "Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. Med Decis Making. 2006;26(6):565-574. doi:10.1177/0272989X06295361.",
+  "Van Calster B, McLernon DJ, van Smeden M, et al. Calibration: the Achilles heel of predictive analytics. BMC Med. 2019;17:230. doi:10.1186/s12916-019-1466-7.",
+  "Wilson EB. Probable inference, the law of succession, and statistical inference. J Am Stat Assoc. 1927;22(158):209-212. doi:10.1080/01621459.1927.10502953.",
+  "Chu Z, Wang SY. Calibrated AI approach to pharmacovigilance using FAERS. npj Digit Med. 2026. doi:10.1038/s41746-026-03273-2.",
+  "Tang Y, Liu S, Zhu Y, et al. Drug-specific safety signal prioritization of antibody-drug conjugates in breast cancer: integrating FAERS pharmacovigilance, machine learning, and clinical contextualization. Front Pharmacol. 2026;17:1941296. doi:10.3389/fphar.2026.1941296.",
+  "Tian Y, Yuan Y, Wei Q, et al. From real-world pharmacovigilance data to clinical practice: a geriatric-specific predictive model for immune-related adverse events in lung cancer based on routine clinical indicators. BMC Geriatr. 2026;26:1008. doi:10.1186/s12877-026-07751-w.",
+  "Xue WY, Li X, Li WT, et al. Post-marketing safety signals and report-level ARIA-E stratification for lecanemab and donanemab: an integrated FAERS and WHO-VigiAccess pharmacovigilance study. Ther Adv Drug Saf. 2026;17:20420986261473013. doi:10.1177/20420986261473013.",
+  "31. Roy V. Predicting immune checkpoint inhibitor cardiotoxicity using machine learning: a systematic review of model performance and methodological quality. Cardiooncology. 2026;12(1):95. doi:10.1186/s40959-026-00505-y.",
+  "32. Fort G, Stone D, Lin CN, Young A, Tan AC. irAE.AI: AI-powered exploration of real-world immune-related adverse events. JAMIA Open. 2026;9(3):ooag094. doi:10.1093/jamiaopen/ooag094."
+ ],
+ "reference_list": [
+  "1 Topalian SL, Hodi FS, Brahmer JR, et al. Safety, activity, and immune correlates of anti-PD-1 antibody in cancer. N Engl J Med 2012; 366(26): 2443–2454. 10.1056/NEJMoa1200690.",
+  "2 Ramos-Casals M, Brahmer JR, Callahan MK, et al. Immune-related adverse events of checkpoint inhibitors. Nat Rev Dis Primers 2020; 6(1): 38. 10.1038/s41572-020-0160-6.",
+  "3 Cain DW, Cidlowski JA. Immune regulation by glucocorticoids. Nat Rev Immunol 2017; 17(4): 233–247. 10.1038/nri.2017.1.",
+  "4 Arbour KC, Mezquita L, Long N, et al. Impact of baseline steroids on efficacy of programmed cell death-1 and programmed death-ligand 1 blockade in patients with non-small-cell lung cancer. J Clin Oncol 2018; 36(28): 2872–2878. 10.1200/JCO.2018.79.0006.",
+  "5 Ricciuti B, Dahlberg SE, Adeni A, et al. Immune checkpoint inhibitor outcomes for patients with non-small-cell lung cancer receiving baseline corticosteroids for palliative versus nonpalliative indications. J Clin Oncol 2019; 37(22): 1927–1934. 10.1200/JCO.19.00189.",
+  "6 Wan G, Nguyen N, Lu C, et al. Systemic glucocorticoid immunosuppression and survival among immune checkpoint inhibitor recipients. JAMA Netw Open 2026; 9(5): e2614323. 10.1001/jamanetworkopen.2026.14323.",
+  "7 Petrelli F, Signorelli D, Ghidini M, et al. Association of steroids use with survival in patients treated with immune checkpoint inhibitors: a systematic review and meta-analysis. Cancers 2020; 12(3): 546. 10.3390/cancers12030546.",
+  "8 Byron Y, Yegorova-Lee S, Tio M. Do corticosteroids affect immunotherapy efficacy in malignancy? A systematic review. Cancer Med 2024; 13(18): e70254. 10.1002/cam4.70254.",
+  "9 Van Buren I, Madison C, Kohn A, et al. Survival among veterans receiving steroids for immune-related adverse events after immune checkpoint inhibitor therapy. JAMA Netw Open 2023; 6(10): e2340695. 10.1001/jamanetworkopen.2023.40695.",
+  "10 U.S. Food and Drug Administration. openFDA: Drug Adverse Event API. Available from: https://open.fda.gov/apis/drug/event/ (accessed 21 December 2026).",
+  "11 Rothman KJ, Lanes S, Sacks ST. The reporting odds ratio and its advantages over the proportional reporting ratio. Pharmacoepidemiol Drug Saf 2004; 13(8): 519–523. 10.1002/pds.1001.",
+  "12 Bate A, Lindquist M, Edwards IR, et al. A Bayesian neural network method for adverse drug reaction signal generation. Eur J Clin Pharmacol 1998; 54(4): 315–321. 10.1007/s002280050466.",
+  "13 Fusaroli M, Salvo F, Begaud B, et al. The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): development and statement. Drug Saf 2024; 47(6): 575–584. 10.1007/s40264-024-01421-9.",
+  "14 Fusaroli M, Salvo F, Begaud B, et al. READUS-PV: explanation and elaboration. Drug Saf 2024; 47(6): 585–599. 10.1007/s40264-024-01423-7.",
+  "15 Fusaroli M, Sartori D, van Puijenbroek EP, et al. Charting and sidestepping the pitfalls of disproportionality analysis. Drug Saf 2026; 49(2): 147–162. 10.1007/s40264-025-01604-y.",
+  "16 Bae JH, Baek YH, Lee JE, et al. Machine learning for detection of safety signals from spontaneous reporting system data: example of nivolumab and docetaxel. Front Pharmacol 2021; 11: 602365. 10.3389/fphar.2020.602365.",
+  "17 Lee JE, Kim JH, Bae JH, et al. Detecting early safety signals of infliximab using machine learning algorithms in the Korea adverse event reporting system. Sci Rep 2022; 12: 14869. 10.1038/s41598-022-18522-z.",
+  "18 Yan D, Lyu B, Yu J, et al. Decoding fatal toxic effects in checkpoint inhibitor therapy using real-world pharmacovigilance data and machine learning. Br J Pharmacol 2026; 183(2): 364–378. 10.1111/bph.70195.",
+  "19 Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ 2024; 385: e078378. 10.1136/bmj-2023-078378.",
+  "20 Lundberg SM, Lee SI. A unified approach to interpreting model predictions. Adv Neural Inf Process Syst 2017; 30: 4765–4774.",
+  "21 Friedman JH. Greedy function approximation: a gradient boosting machine. Ann Stat 2001; 29(5): 1189–1232. 10.1214/aos/1013203451.",
+  "22 Platt JC. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. Adv Neural Inf Process Syst 1999; 12: 461–467.",
+  "23 Niculescu-Mizil A, Caruana R. Predicting good probabilities with supervised learning. Proc 22nd Int Conf Mach Learn. 2005: 625–632. 10.1145/1102351.1102430.",
+  "24 Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. Med Decis Making 2006; 26(6): 565–574. 10.1177/0272989X06295361.",
+  "25 Van Calster B, McLernon DJ, van Smeden M, et al. Calibration: the Achilles heel of predictive analytics. BMC Med 2019; 17: 230. 10.1186/s12916-019-1466-7.",
+  "26 Wilson EB. Probable inference, the law of succession, and statistical inference. J Am Stat Assoc 1927; 22(158): 209–212. 10.1080/01621459.1927.10502953.",
+  "27 Chu Z, Wang SY. Calibrated AI approach to pharmacovigilance using FAERS. npj Digit Med 2026. Epub ahead of print. 10.1038/s41746-026-03273-2.",
+  "28 Tang Y, Liu S, Zhu Y, et al. Drug-specific safety signal prioritization of antibody-drug conjugates in breast cancer: integrating FAERS pharmacovigilance, machine learning, and clinical contextualization. Front Pharmacol 2026; 17: 1941296. 10.3389/fphar.2026.1941296.",
+  "29 Tian Y, Yuan Y, Wei Q, et al. From real-world pharmacovigilance data to clinical practice: a geriatric-specific predictive model for immune-related adverse events in lung cancer based on routine clinical indicators. BMC Geriatr 2026; 26: 1008. 10.1186/s12877-026-07751-w.",
+  "30 Xue WY, Li X, Li WT, et al. Post-marketing safety signals and report-level ARIA-E stratification for lecanemab and donanemab: an integrated FAERS and WHO-VigiAccess pharmacovigilance study. Ther Adv Drug Saf 2026; 17: 20420986261473013. 10.1177/20420986261473013.",
+  "31 Roy V. Predicting immune checkpoint inhibitor cardiotoxicity using machine learning: a systematic review of model performance and methodological quality. Cardiooncology 2026; 12(1): 95. 10.1186/s40959-026-00505-y.",
+  "32 Fort G, Stone D, Lin CN, Young A, Tan AC. irAE.AI: AI-powered exploration of real-world immune-related adverse events. JAMIA Open 2026; 9(3): ooag094. 10.1093/jamiaopen/ooag094.",
+  "33 van Dijk EJ, Smeenk MM, Bensch F, et al. Checkpoint inhibitor effectiveness after corticosteroids and second-line immunosuppressants for immune-related adverse events in non-small-cell lung cancer. ESMO Open 2026; 11(2): 106052. 10.1016/j.esmoop.2025.106052.",
+  "34 Zhao LX, Wang C, Zou J, Ranasinghe P. Machine learning model for predicting severe adverse events in oncology patients using the US Food and Drug Administration Adverse Event Reporting System. JCO Clin Cancer Inform 2026; 10: e2500081. 10.1200/CCI-25-00081.",
+  "35 Ciccarelli L, Mahaux O, Roshan C, et al. Optimising pharmacovigilance efficiency with MLIT (Machine Learning for Intelligent Triage): a tool for statistical safety alerts. Drug Saf 2026; 49(12): 1607–1623. 10.1007/s40264-026-01696-0.",
+  "36 Ma M, Su H, Yan J, et al. Comparative safety profile of immune-related adverse events associated with immune checkpoint inhibitors in unresectable hepatocellular carcinoma: a cross-database pharmacovigilance study. Naunyn Schmiedebergs Arch Pharmacol 2026. Epub ahead of print. 10.1007/s00210-026-06175-y."
+ ],
+ "note": "Reference list renumbered, cleaned and verified as 36 entries in R14; all 36 cited in main text; tables and figure legends moved after references."
+}

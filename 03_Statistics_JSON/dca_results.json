@@ -1,0 +1,414 @@
+{
+  "analysis": "exploratory decision-curve analysis (DCA)",
+  "endpoint": "drug_ineffective (primary)",
+  "probability": "frozen Platt-calibrated test-set probability",
+  "test_n": 46994,
+  "test_pos": 2178,
+  "test_prevalence": 0.046346,
+  "net_benefit_definition": "TP/N - FP/N * pt/(1-pt)",
+  "bootstrap": "1000 paired resamples of test rows, seed 42, percentile 95% CI",
+  "thresholds": [
+    {
+      "threshold": 0.01,
+      "nb_model": 0.036325,
+      "nb_model_lo": 0.034364,
+      "nb_model_hi": 0.038206,
+      "nb_treat_all": 0.036713,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.02,
+      "nb_model": 0.027678,
+      "nb_model_lo": 0.025756,
+      "nb_model_hi": 0.029456,
+      "nb_treat_all": 0.026884,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.03,
+      "nb_model": 0.019769,
+      "nb_model_lo": 0.018134,
+      "nb_model_hi": 0.021396,
+      "nb_treat_all": 0.016852,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.04,
+      "nb_model": 0.015412,
+      "nb_model_lo": 0.013819,
+      "nb_model_hi": 0.017008,
+      "nb_treat_all": 0.006611,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.05,
+      "nb_model": 0.012567,
+      "nb_model_lo": 0.011102,
+      "nb_model_hi": 0.014023,
+      "nb_treat_all": -0.003846,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.06,
+      "nb_model": 0.010571,
+      "nb_model_lo": 0.009141,
+      "nb_model_hi": 0.011912,
+      "nb_treat_all": -0.014525,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.07,
+      "nb_model": 0.009685,
+      "nb_model_lo": 0.008341,
+      "nb_model_hi": 0.010938,
+      "nb_treat_all": -0.025434,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.08,
+      "nb_model": 0.009083,
+      "nb_model_lo": 0.007783,
+      "nb_model_hi": 0.010188,
+      "nb_treat_all": -0.03658,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.09,
+      "nb_model": 0.008305,
+      "nb_model_lo": 0.007169,
+      "nb_model_hi": 0.009423,
+      "nb_treat_all": -0.047971,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.1,
+      "nb_model": 0.007729,
+      "nb_model_lo": 0.006655,
+      "nb_model_hi": 0.00881,
+      "nb_treat_all": -0.059615,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.11,
+      "nb_model": 0.007326,
+      "nb_model_lo": 0.006251,
+      "nb_model_hi": 0.008326,
+      "nb_treat_all": -0.071521,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.12,
+      "nb_model": 0.006752,
+      "nb_model_lo": 0.005693,
+      "nb_model_hi": 0.007731,
+      "nb_treat_all": -0.083697,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.13,
+      "nb_model": 0.006055,
+      "nb_model_lo": 0.005105,
+      "nb_model_hi": 0.007039,
+      "nb_treat_all": -0.096154,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.14,
+      "nb_model": 0.00516,
+      "nb_model_lo": 0.004218,
+      "nb_model_hi": 0.006089,
+      "nb_treat_all": -0.1089,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.15,
+      "nb_model": 0.004879,
+      "nb_model_lo": 0.003948,
+      "nb_model_hi": 0.005833,
+      "nb_treat_all": -0.121945,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.16,
+      "nb_model": 0.004639,
+      "nb_model_lo": 0.003702,
+      "nb_model_hi": 0.005542,
+      "nb_treat_all": -0.135302,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.17,
+      "nb_model": 0.004375,
+      "nb_model_lo": 0.003518,
+      "nb_model_hi": 0.005286,
+      "nb_treat_all": -0.14898,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.18,
+      "nb_model": 0.004011,
+      "nb_model_lo": 0.003178,
+      "nb_model_hi": 0.004917,
+      "nb_treat_all": -0.162992,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.19,
+      "nb_model": 0.003618,
+      "nb_model_lo": 0.002762,
+      "nb_model_hi": 0.004458,
+      "nb_treat_all": -0.17735,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.2,
+      "nb_model": 0.003314,
+      "nb_model_lo": 0.002484,
+      "nb_model_hi": 0.004171,
+      "nb_treat_all": -0.192067,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.21,
+      "nb_model": 0.002996,
+      "nb_model_lo": 0.002159,
+      "nb_model_hi": 0.003859,
+      "nb_treat_all": -0.207157,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.22,
+      "nb_model": 0.002707,
+      "nb_model_lo": 0.001886,
+      "nb_model_hi": 0.003528,
+      "nb_treat_all": -0.222633,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.23,
+      "nb_model": 0.002421,
+      "nb_model_lo": 0.001594,
+      "nb_model_hi": 0.003193,
+      "nb_treat_all": -0.238511,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.24,
+      "nb_model": 0.002121,
+      "nb_model_lo": 0.001311,
+      "nb_model_hi": 0.002908,
+      "nb_treat_all": -0.254807,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.25,
+      "nb_model": 0.002121,
+      "nb_model_lo": 0.001326,
+      "nb_model_hi": 0.002866,
+      "nb_treat_all": -0.271538,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.26,
+      "nb_model": 0.001956,
+      "nb_model_lo": 0.00115,
+      "nb_model_hi": 0.00272,
+      "nb_treat_all": -0.288721,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.27,
+      "nb_model": 0.001745,
+      "nb_model_lo": 0.00095,
+      "nb_model_hi": 0.002475,
+      "nb_treat_all": -0.306375,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.28,
+      "nb_model": 0.001425,
+      "nb_model_lo": 0.000626,
+      "nb_model_hi": 0.002123,
+      "nb_treat_all": -0.324519,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.29,
+      "nb_model": 0.001401,
+      "nb_model_lo": 0.0006,
+      "nb_model_hi": 0.002127,
+      "nb_treat_all": -0.343174,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.3,
+      "nb_model": 0.001216,
+      "nb_model_lo": 0.000429,
+      "nb_model_hi": 0.001937,
+      "nb_treat_all": -0.362362,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.31,
+      "nb_model": 0.001007,
+      "nb_model_lo": 0.000265,
+      "nb_model_hi": 0.001676,
+      "nb_treat_all": -0.382107,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.32,
+      "nb_model": 0.000785,
+      "nb_model_lo": 7.8e-05,
+      "nb_model_hi": 0.001456,
+      "nb_treat_all": -0.402432,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.33,
+      "nb_model": 0.000536,
+      "nb_model_lo": -0.000187,
+      "nb_model_hi": 0.001204,
+      "nb_treat_all": -0.423364,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.34,
+      "nb_model": 0.000495,
+      "nb_model_lo": -0.000256,
+      "nb_model_hi": 0.001156,
+      "nb_treat_all": -0.44493,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.35,
+      "nb_model": 0.000489,
+      "nb_model_lo": -0.00022,
+      "nb_model_hi": 0.001185,
+      "nb_treat_all": -0.467159,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.36,
+      "nb_model": 0.000269,
+      "nb_model_lo": -0.000419,
+      "nb_model_hi": 0.000939,
+      "nb_treat_all": -0.490084,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.37,
+      "nb_model": 0.000266,
+      "nb_model_lo": -0.000442,
+      "nb_model_hi": 0.000917,
+      "nb_treat_all": -0.513736,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.38,
+      "nb_model": 0.000233,
+      "nb_model_lo": -0.000463,
+      "nb_model_hi": 0.00084,
+      "nb_treat_all": -0.538151,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.39,
+      "nb_model": 0.000198,
+      "nb_model_lo": -0.000476,
+      "nb_model_hi": 0.000789,
+      "nb_treat_all": -0.563367,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.4,
+      "nb_model": 0.000156,
+      "nb_model_lo": -0.000518,
+      "nb_model_hi": 0.000745,
+      "nb_treat_all": -0.589423,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.41,
+      "nb_model": 3.8e-05,
+      "nb_model_lo": -0.000628,
+      "nb_model_hi": 0.000613,
+      "nb_treat_all": -0.616362,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.42,
+      "nb_model": -2e-05,
+      "nb_model_lo": -0.000689,
+      "nb_model_hi": 0.000568,
+      "nb_treat_all": -0.64423,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.43,
+      "nb_model": -2.8e-05,
+      "nb_model_lo": -0.000711,
+      "nb_model_hi": 0.000577,
+      "nb_treat_all": -0.673077,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.44,
+      "nb_model": -8.4e-05,
+      "nb_model_lo": -0.000787,
+      "nb_model_hi": 0.000509,
+      "nb_treat_all": -0.702953,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.45,
+      "nb_model": -4.8e-05,
+      "nb_model_lo": -0.000722,
+      "nb_model_hi": 0.000532,
+      "nb_treat_all": -0.733916,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.46,
+      "nb_model": -0.000166,
+      "nb_model_lo": -0.000823,
+      "nb_model_hi": 0.000401,
+      "nb_treat_all": -0.766025,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.47,
+      "nb_model": -0.000401,
+      "nb_model_lo": -0.001018,
+      "nb_model_hi": 0.000149,
+      "nb_treat_all": -0.799347,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.48,
+      "nb_model": -0.000416,
+      "nb_model_lo": -0.001033,
+      "nb_model_hi": 0.000146,
+      "nb_treat_all": -0.833949,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.49,
+      "nb_model": -0.000499,
+      "nb_model_lo": -0.001131,
+      "nb_model_hi": 2e-05,
+      "nb_treat_all": -0.869909,
+      "nb_treat_none": 0.0
+    },
+    {
+      "threshold": 0.5,
+      "nb_model": -0.000553,
+      "nb_model_lo": -0.00117,
+      "nb_model_hi": -2.1e-05,
+      "nb_treat_all": -0.907307,
+      "nb_treat_none": 0.0
+    }
+  ],
+  "interpretation": "Net benefit of using the calibrated score to select reports for review, within the reporting-data framework. NOT patient-level clinical net benefit: FAERS has no defined population denominator and no verified exposure/outcome timing. Treat-all and treat-none are within-dataset reference strategies.",
+  "data_sha256": "see confirmatory_results.json"
+}

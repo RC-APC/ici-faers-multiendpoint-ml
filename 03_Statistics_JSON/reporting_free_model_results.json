@@ -1,0 +1,480 @@
+{
+ "analysis": "reporting-free model ablation (primary endpoint drug_ineffective)",
+ "source": "04_Code/frozen_artifacts.npz (identical snapshot/split/label)",
+ "n_train": 46500,
+ "n_test": 46994,
+ "n_test_pos": 2178,
+ "seed": 42,
+ "boot_B": 2000,
+ "variants": {
+  "M0_full_28": {
+   "dropped": [],
+   "n_features": 28,
+   "features": [
+    "sex_male",
+    "sex_female",
+    "year",
+    "n_ae",
+    "n_drugs",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+   ],
+   "roc_auc": {
+    "point": 0.7203,
+    "lo": 0.7096,
+    "hi": 0.731,
+    "n_boot": 2000
+   },
+   "pr_auc": 0.1623,
+   "platt": {
+    "a": 1.052,
+    "b": -3.3987,
+    "brier_raw": 0.2389,
+    "brier_platt": 0.0418
+   },
+   "strata_auc": {
+    "A": {
+     "point": 0.6536,
+     "lo": 0.6397,
+     "hi": 0.6667,
+     "n_boot": 500
+    },
+    "B": {
+     "point": 0.7466,
+     "lo": 0.723,
+     "hi": 0.7683,
+     "n_boot": 500
+    },
+    "C": {
+     "point": 0.6814,
+     "lo": 0.6467,
+     "hi": 0.7148,
+     "n_boot": 500
+    }
+   },
+   "delta_vs_M0": {
+    "delta": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "P_delta_lt_0": 0.0,
+    "n_boot": 2000
+   },
+   "H1_B_minus_A": {
+    "delta": 0.093,
+    "lo": 0.0679,
+    "hi": 0.1185
+   }
+  },
+  "M1_drop_n_ae_27": {
+   "dropped": [
+    "n_ae"
+   ],
+   "n_features": 27,
+   "features": [
+    "sex_male",
+    "sex_female",
+    "year",
+    "n_drugs",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+   ],
+   "roc_auc": {
+    "point": 0.7118,
+    "lo": 0.6996,
+    "hi": 0.7236,
+    "n_boot": 2000
+   },
+   "pr_auc": 0.1591,
+   "platt": {
+    "a": 1.0473,
+    "b": -3.4346,
+    "brier_raw": 0.2521,
+    "brier_platt": 0.0419
+   },
+   "strata_auc": {
+    "A": {
+     "point": 0.6426,
+     "lo": 0.6266,
+     "hi": 0.6589,
+     "n_boot": 500
+    },
+    "B": {
+     "point": 0.7438,
+     "lo": 0.7212,
+     "hi": 0.7656,
+     "n_boot": 500
+    },
+    "C": {
+     "point": 0.6773,
+     "lo": 0.6423,
+     "hi": 0.7121,
+     "n_boot": 500
+    }
+   },
+   "delta_vs_M0": {
+    "delta": -0.0086,
+    "lo": -0.0169,
+    "hi": -0.0001,
+    "P_delta_lt_0": 0.977,
+    "n_boot": 2000
+   },
+   "H1_B_minus_A": {
+    "delta": 0.1011,
+    "lo": 0.0758,
+    "hi": 0.126
+   }
+  },
+  "M2_drop_n_ae_n_drugs_26": {
+   "dropped": [
+    "n_ae",
+    "n_drugs"
+   ],
+   "n_features": 26,
+   "features": [
+    "sex_male",
+    "sex_female",
+    "year",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+   ],
+   "roc_auc": {
+    "point": 0.6442,
+    "lo": 0.6311,
+    "hi": 0.6571,
+    "n_boot": 2000
+   },
+   "pr_auc": 0.1434,
+   "platt": {
+    "a": 1.0651,
+    "b": -3.4919,
+    "brier_raw": 0.2711,
+    "brier_platt": 0.0422
+   },
+   "strata_auc": {
+    "A": {
+     "point": 0.5456,
+     "lo": 0.5296,
+     "hi": 0.5619,
+     "n_boot": 500
+    },
+    "B": {
+     "point": 0.7153,
+     "lo": 0.6881,
+     "hi": 0.74,
+     "n_boot": 500
+    },
+    "C": {
+     "point": 0.6819,
+     "lo": 0.6426,
+     "hi": 0.7138,
+     "n_boot": 500
+    }
+   },
+   "delta_vs_M0": {
+    "delta": -0.0761,
+    "lo": -0.0881,
+    "hi": -0.0648,
+    "P_delta_lt_0": 1.0,
+    "n_boot": 2000
+   },
+   "H1_B_minus_A": {
+    "delta": 0.1697,
+    "lo": 0.1409,
+    "hi": 0.1972
+   }
+  },
+  "M3_patient_prescription_only_25": {
+   "dropped": [
+    "n_ae",
+    "n_drugs",
+    "year"
+   ],
+   "n_features": 25,
+   "features": [
+    "sex_male",
+    "sex_female",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+   ],
+   "roc_auc": {
+    "point": 0.6418,
+    "lo": 0.6284,
+    "hi": 0.6544,
+    "n_boot": 2000
+   },
+   "pr_auc": 0.1401,
+   "platt": {
+    "a": 1.0508,
+    "b": -3.5208,
+    "brier_raw": 0.1932,
+    "brier_platt": 0.0425
+   },
+   "strata_auc": {
+    "A": {
+     "point": 0.5548,
+     "lo": 0.5387,
+     "hi": 0.5711,
+     "n_boot": 500
+    },
+    "B": {
+     "point": 0.6951,
+     "lo": 0.6655,
+     "hi": 0.7196,
+     "n_boot": 500
+    },
+    "C": {
+     "point": 0.6928,
+     "lo": 0.6564,
+     "hi": 0.7257,
+     "n_boot": 500
+    }
+   },
+   "delta_vs_M0": {
+    "delta": -0.0786,
+    "lo": -0.0909,
+    "hi": -0.0671,
+    "P_delta_lt_0": 1.0,
+    "n_boot": 2000
+   },
+   "H1_B_minus_A": {
+    "delta": 0.1403,
+    "lo": 0.1096,
+    "hi": 0.1686
+   }
+  },
+  "M1b_drop_n_drugs_only_27": {
+   "dropped": [
+    "n_drugs"
+   ],
+   "n_features": 27,
+   "features": [
+    "sex_male",
+    "sex_female",
+    "year",
+    "n_ae",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+   ],
+   "roc_auc": {
+    "point": 0.6748,
+    "lo": 0.6628,
+    "hi": 0.6868,
+    "n_boot": 2000
+   },
+   "pr_auc": 0.1477,
+   "platt": {
+    "a": 1.0425,
+    "b": -3.4455,
+    "brier_raw": 0.2537,
+    "brier_platt": 0.0422
+   },
+   "strata_auc": {
+    "A": {
+     "point": 0.598,
+     "lo": 0.5843,
+     "hi": 0.6135,
+     "n_boot": 500
+    },
+    "B": {
+     "point": 0.7129,
+     "lo": 0.6871,
+     "hi": 0.7384,
+     "n_boot": 500
+    },
+    "C": {
+     "point": 0.6975,
+     "lo": 0.6615,
+     "hi": 0.729,
+     "n_boot": 500
+    }
+   },
+   "delta_vs_M0": {
+    "delta": -0.0455,
+    "lo": -0.0529,
+    "hi": -0.0379,
+    "P_delta_lt_0": 1.0,
+    "n_boot": 2000
+   }
+  },
+  "M1c_drop_year_only_27": {
+   "dropped": [
+    "year"
+   ],
+   "n_features": 27,
+   "features": [
+    "sex_male",
+    "sex_female",
+    "n_ae",
+    "n_drugs",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+   ],
+   "roc_auc": {
+    "point": 0.707,
+    "lo": 0.6958,
+    "hi": 0.7179,
+    "n_boot": 2000
+   },
+   "pr_auc": 0.1503,
+   "platt": {
+    "a": 1.0301,
+    "b": -3.4189,
+    "brier_raw": 0.182,
+    "brier_platt": 0.0422
+   },
+   "strata_auc": {
+    "A": {
+     "point": 0.6336,
+     "lo": 0.6203,
+     "hi": 0.648,
+     "n_boot": 500
+    },
+    "B": {
+     "point": 0.7497,
+     "lo": 0.727,
+     "hi": 0.7711,
+     "n_boot": 500
+    },
+    "C": {
+     "point": 0.6719,
+     "lo": 0.6361,
+     "hi": 0.7056,
+     "n_boot": 500
+    }
+   },
+   "delta_vs_M0": {
+    "delta": -0.0134,
+    "lo": -0.0175,
+    "hi": -0.0092,
+    "P_delta_lt_0": 1.0,
+    "n_boot": 2000
+   }
+  }
+ }
+}

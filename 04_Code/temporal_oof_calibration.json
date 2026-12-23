@@ -1,0 +1,24 @@
+{
+  "design": "exploratory; calibrator fitted on forward-chained 2019-2020 -> 2021-2022 OOF predictions, applied to frozen 2023-2026 test predictions",
+  "label_definition": "frozen main-analysis y (all calibration metrics use the same y)",
+  "primary_random_oof_calibrator": {
+    "coef": 1.0520315999868757,
+    "intercept": -3.398680192767123,
+    "test": {
+      "brier": 0.04178,
+      "slope": 0.7239,
+      "mean_pred": 0.0443
+    }
+  },
+  "temporal_oof_calibrator": {
+    "coef": 0.6642665829761407,
+    "intercept": -2.7787379320930166,
+    "test": {
+      "brier": 0.04201,
+      "slope": 1.1487,
+      "mean_pred": 0.0614
+    }
+  },
+  "test_prevalence": 0.0463,
+  "n_test": 46994
+}

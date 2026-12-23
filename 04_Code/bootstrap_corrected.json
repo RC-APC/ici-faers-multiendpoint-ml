@@ -1,0 +1,430 @@
+{
+  "analysis": "stratified percentile bootstrap",
+  "bootstrap_method": "stratified percentile bootstrap; roc_auc_score recomputed on each resampled (y,p) pair; predictions frozen; B=2000; seed=42",
+  "B": 2000,
+  "seed": 42,
+  "endpoints": {
+    "drug_ineffective": {
+      "family": "efficacy",
+      "n_positive": 3295,
+      "roc_auc": {
+        "point": 0.7203,
+        "lo": 0.7096,
+        "hi": 0.731,
+        "n_boot": 2000,
+        "n_pos": 2178,
+        "n_neg": 44816
+      },
+      "stratified": {
+        "A": {
+          "point": 0.6536,
+          "lo": 0.6402,
+          "hi": 0.6668,
+          "n_boot": 2000,
+          "n_pos": 1437,
+          "n_neg": 40386
+        },
+        "B": {
+          "point": 0.7466,
+          "lo": 0.724,
+          "hi": 0.7686,
+          "n_boot": 2000,
+          "n_pos": 474,
+          "n_neg": 3676
+        },
+        "C": {
+          "point": 0.6814,
+          "lo": 0.6466,
+          "hi": 0.7148,
+          "n_boot": 2000,
+          "n_pos": 267,
+          "n_neg": 754
+        }
+      }
+    },
+    "disease_progression": {
+      "family": "efficacy",
+      "n_positive": 2420,
+      "roc_auc": {
+        "point": 0.7042,
+        "lo": 0.6919,
+        "hi": 0.7162,
+        "n_boot": 2000,
+        "n_pos": 1606,
+        "n_neg": 45388
+      },
+      "stratified": {
+        "A": {
+          "point": 0.7066,
+          "lo": 0.6938,
+          "hi": 0.7184,
+          "n_boot": 2000,
+          "n_pos": 1424,
+          "n_neg": 40399
+        },
+        "B": {
+          "point": 0.7078,
+          "lo": 0.6637,
+          "hi": 0.7515,
+          "n_boot": 2000,
+          "n_pos": 136,
+          "n_neg": 4014
+        },
+        "C": {
+          "point": 0.6973,
+          "lo": 0.6242,
+          "hi": 0.7731,
+          "n_boot": 2000,
+          "n_pos": 46,
+          "n_neg": 975
+        }
+      }
+    },
+    "neoplasm_progression": {
+      "family": "efficacy",
+      "n_positive": 5489,
+      "roc_auc": {
+        "point": 0.7285,
+        "lo": 0.7194,
+        "hi": 0.7379,
+        "n_boot": 2000,
+        "n_pos": 2612,
+        "n_neg": 44382
+      },
+      "stratified": {
+        "A": {
+          "point": 0.719,
+          "lo": 0.7092,
+          "hi": 0.7289,
+          "n_boot": 2000,
+          "n_pos": 2483,
+          "n_neg": 39340
+        },
+        "B": {
+          "point": 0.7721,
+          "lo": 0.7328,
+          "hi": 0.8104,
+          "n_boot": 2000,
+          "n_pos": 116,
+          "n_neg": 4034
+        },
+        "C": null
+      }
+    },
+    "ir_colitis": {
+      "family": "irae",
+      "n_positive": 4575,
+      "roc_auc": {
+        "point": 0.6711,
+        "lo": 0.658,
+        "hi": 0.6835,
+        "n_boot": 2000,
+        "n_pos": 2283,
+        "n_neg": 44711
+      },
+      "stratified": {
+        "A": {
+          "point": 0.6695,
+          "lo": 0.6566,
+          "hi": 0.683,
+          "n_boot": 2000,
+          "n_pos": 2005,
+          "n_neg": 39818
+        },
+        "B": {
+          "point": 0.6312,
+          "lo": 0.5893,
+          "hi": 0.6737,
+          "n_boot": 2000,
+          "n_pos": 184,
+          "n_neg": 3966
+        },
+        "C": {
+          "point": 0.7251,
+          "lo": 0.6714,
+          "hi": 0.7745,
+          "n_boot": 2000,
+          "n_pos": 94,
+          "n_neg": 927
+        }
+      }
+    },
+    "ir_pneumonitis": {
+      "family": "irae",
+      "n_positive": 2946,
+      "roc_auc": {
+        "point": 0.6349,
+        "lo": 0.6181,
+        "hi": 0.652,
+        "n_boot": 2000,
+        "n_pos": 1287,
+        "n_neg": 45707
+      },
+      "stratified": {
+        "A": {
+          "point": 0.6446,
+          "lo": 0.6258,
+          "hi": 0.6622,
+          "n_boot": 2000,
+          "n_pos": 1126,
+          "n_neg": 40697
+        },
+        "B": {
+          "point": 0.5641,
+          "lo": 0.5132,
+          "hi": 0.6143,
+          "n_boot": 2000,
+          "n_pos": 141,
+          "n_neg": 4009
+        },
+        "C": {
+          "point": 0.6404,
+          "lo": 0.5299,
+          "hi": 0.7361,
+          "n_boot": 2000,
+          "n_pos": 20,
+          "n_neg": 1001
+        }
+      }
+    },
+    "ir_hepatitis": {
+      "family": "irae",
+      "n_positive": 2922,
+      "roc_auc": {
+        "point": 0.6481,
+        "lo": 0.6334,
+        "hi": 0.6628,
+        "n_boot": 2000,
+        "n_pos": 1588,
+        "n_neg": 45406
+      },
+      "stratified": {
+        "A": {
+          "point": 0.6539,
+          "lo": 0.639,
+          "hi": 0.6704,
+          "n_boot": 2000,
+          "n_pos": 1392,
+          "n_neg": 40431
+        },
+        "B": {
+          "point": 0.6458,
+          "lo": 0.5953,
+          "hi": 0.6931,
+          "n_boot": 2000,
+          "n_pos": 139,
+          "n_neg": 4011
+        },
+        "C": {
+          "point": 0.6021,
+          "lo": 0.5239,
+          "hi": 0.6836,
+          "n_boot": 2000,
+          "n_pos": 57,
+          "n_neg": 964
+        }
+      }
+    },
+    "ir_thyroiditis": {
+      "family": "irae",
+      "n_positive": 4270,
+      "roc_auc": {
+        "point": 0.7498,
+        "lo": 0.7401,
+        "hi": 0.759,
+        "n_boot": 2000,
+        "n_pos": 2633,
+        "n_neg": 44361
+      },
+      "stratified": {
+        "A": {
+          "point": 0.7516,
+          "lo": 0.7413,
+          "hi": 0.761,
+          "n_boot": 2000,
+          "n_pos": 2430,
+          "n_neg": 39393
+        },
+        "B": {
+          "point": 0.7232,
+          "lo": 0.6839,
+          "hi": 0.7605,
+          "n_boot": 2000,
+          "n_pos": 179,
+          "n_neg": 3971
+        },
+        "C": {
+          "point": 0.7499,
+          "lo": 0.6598,
+          "hi": 0.8292,
+          "n_boot": 2000,
+          "n_pos": 24,
+          "n_neg": 997
+        }
+      }
+    },
+    "infection": {
+      "family": "toxicity",
+      "n_positive": 7311,
+      "roc_auc": {
+        "point": 0.7418,
+        "lo": 0.7329,
+        "hi": 0.7508,
+        "n_boot": 2000,
+        "n_pos": 3068,
+        "n_neg": 43926
+      },
+      "stratified": {
+        "A": {
+          "point": 0.7394,
+          "lo": 0.7295,
+          "hi": 0.749,
+          "n_boot": 2000,
+          "n_pos": 2402,
+          "n_neg": 39421
+        },
+        "B": {
+          "point": 0.671,
+          "lo": 0.6441,
+          "hi": 0.697,
+          "n_boot": 2000,
+          "n_pos": 488,
+          "n_neg": 3662
+        },
+        "C": {
+          "point": 0.7649,
+          "lo": 0.7241,
+          "hi": 0.8042,
+          "n_boot": 2000,
+          "n_pos": 178,
+          "n_neg": 843
+        }
+      }
+    },
+    "hyperglycemia": {
+      "family": "toxicity",
+      "n_positive": 1957,
+      "roc_auc": {
+        "point": 0.6357,
+        "lo": 0.6167,
+        "hi": 0.6541,
+        "n_boot": 2000,
+        "n_pos": 954,
+        "n_neg": 46040
+      },
+      "stratified": {
+        "A": {
+          "point": 0.6315,
+          "lo": 0.6114,
+          "hi": 0.6525,
+          "n_boot": 2000,
+          "n_pos": 846,
+          "n_neg": 40977
+        },
+        "B": {
+          "point": 0.6222,
+          "lo": 0.561,
+          "hi": 0.6826,
+          "n_boot": 2000,
+          "n_pos": 92,
+          "n_neg": 4058
+        },
+        "C": {
+          "point": 0.8722,
+          "lo": 0.7602,
+          "hi": 0.9626,
+          "n_boot": 2000,
+          "n_pos": 16,
+          "n_neg": 1005
+        }
+      }
+    },
+    "adrenal_insufficiency": {
+      "family": "toxicity",
+      "n_positive": 1540,
+      "roc_auc": {
+        "point": 0.6687,
+        "lo": 0.6513,
+        "hi": 0.6866,
+        "n_boot": 2000,
+        "n_pos": 937,
+        "n_neg": 46057
+      },
+      "stratified": {
+        "A": {
+          "point": 0.6643,
+          "lo": 0.645,
+          "hi": 0.6836,
+          "n_boot": 2000,
+          "n_pos": 852,
+          "n_neg": 40971
+        },
+        "B": {
+          "point": 0.6256,
+          "lo": 0.5485,
+          "hi": 0.6986,
+          "n_boot": 2000,
+          "n_pos": 70,
+          "n_neg": 4080
+        },
+        "C": {
+          "point": 0.883,
+          "lo": 0.7776,
+          "hi": 0.982,
+          "n_boot": 2000,
+          "n_pos": 15,
+          "n_neg": 1006
+        }
+      }
+    },
+    "death": {
+      "family": "reference",
+      "n_positive": 6877,
+      "roc_auc": {
+        "point": 0.6619,
+        "lo": 0.6526,
+        "hi": 0.6719,
+        "n_boot": 2000,
+        "n_pos": 3438,
+        "n_neg": 43556
+      },
+      "stratified": {
+        "A": {
+          "point": 0.651,
+          "lo": 0.6416,
+          "hi": 0.6606,
+          "n_boot": 2000,
+          "n_pos": 3212,
+          "n_neg": 38611
+        },
+        "B": {
+          "point": 0.6916,
+          "lo": 0.6497,
+          "hi": 0.7307,
+          "n_boot": 2000,
+          "n_pos": 188,
+          "n_neg": 3962
+        },
+        "C": {
+          "point": 0.648,
+          "lo": 0.5407,
+          "hi": 0.7501,
+          "n_boot": 2000,
+          "n_pos": 38,
+          "n_neg": 983
+        }
+      }
+    }
+  },
+  "h1": {
+    "auc_A": 0.6536,
+    "auc_B": 0.7466,
+    "delta": 0.093,
+    "lo": 0.0676,
+    "hi": 0.1175,
+    "prop_delta_ge_0_05": 0.9995,
+    "n_A_pos": 1437,
+    "n_B_pos": 474,
+    "verdict": "SUPPORTED (CI lower bound > 0); >=0.05 magnitude supported"
+  }
+}

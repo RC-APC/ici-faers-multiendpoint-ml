@@ -1,0 +1,73 @@
+{
+  "note": "direct bootstrap (roc_auc_score on resampled pairs), frozen main labels, seed 42, B=2000",
+  "S1_primary_suspect_ICI": {
+    "n": 84775,
+    "train_n": 43676,
+    "test_n": 41099,
+    "test_pos": 1645,
+    "roc_auc": {
+      "point": 0.6847,
+      "lo": 0.6714,
+      "hi": 0.6984,
+      "n_boot": 2000,
+      "n_pos": 1645,
+      "n_neg": 39454
+    }
+  },
+  "S3_random_split": {
+    "n": 93494,
+    "train_n": 46278,
+    "test_n": 47216,
+    "test_pos": 1671,
+    "roc_auc": {
+      "point": 0.8123,
+      "lo": 0.8014,
+      "hi": 0.8227,
+      "n_boot": 2000,
+      "n_pos": 1671,
+      "n_neg": 45545
+    }
+  },
+  "S4_drop_complexity_features": {
+    "n": 93494,
+    "train_n": 46500,
+    "test_n": 46994,
+    "test_pos": 2178,
+    "roc_auc": {
+      "point": 0.6442,
+      "lo": 0.6311,
+      "hi": 0.6571,
+      "n_boot": 2000,
+      "n_pos": 2178,
+      "n_neg": 44816
+    }
+  },
+  "S6_drop_year": {
+    "n": 93494,
+    "train_n": 46500,
+    "test_n": 46994,
+    "test_pos": 2178,
+    "roc_auc": {
+      "point": 0.707,
+      "lo": 0.6958,
+      "hi": 0.7179,
+      "n_boot": 2000,
+      "n_pos": 2178,
+      "n_neg": 44816
+    }
+  },
+  "S7_drop_year_complexity": {
+    "n": 93494,
+    "train_n": 46500,
+    "test_n": 46994,
+    "test_pos": 2178,
+    "roc_auc": {
+      "point": 0.6418,
+      "lo": 0.6284,
+      "hi": 0.6544,
+      "n_boot": 2000,
+      "n_pos": 2178,
+      "n_neg": 44816
+    }
+  }
+}

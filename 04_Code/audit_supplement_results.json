@@ -1,0 +1,68 @@
+{
+  "analysis": "post-hoc audit supplement (not part of frozen confirmatory specification)",
+  "note": "Age-augmented rebuild: S5/S5b are post-audit comparisons; S6/S7 are ablations that retain the age features.",
+  "analyses": {
+    "S5_undeduplicated_full": {
+      "name": "S5_undeduplicated_full",
+      "n": 50446,
+      "train_n": 47566,
+      "test_n": 50446,
+      "test_pos": 2488,
+      "n_features": 28,
+      "dropped": [],
+      "roc_auc": {
+        "point": 0.7254,
+        "lo": 0.7148,
+        "hi": 0.7359,
+        "n_boot": 2000,
+        "n_pos": 2488,
+        "n_neg": 47958
+      }
+    },
+    "S6_drop_year": {
+      "n": 93494,
+      "train_n": 46500,
+      "test_n": 46994,
+      "test_pos": 2178,
+      "roc_auc": {
+        "point": 0.707,
+        "lo": 0.6958,
+        "hi": 0.7179,
+        "n_boot": 2000,
+        "n_pos": 2178,
+        "n_neg": 44816
+      }
+    },
+    "S7_drop_year_complexity": {
+      "n": 93494,
+      "train_n": 46500,
+      "test_n": 46994,
+      "test_pos": 2178,
+      "roc_auc": {
+        "point": 0.6418,
+        "lo": 0.6284,
+        "hi": 0.6544,
+        "n_boot": 2000,
+        "n_pos": 2178,
+        "n_neg": 44816
+      }
+    },
+    "reference_frozen_dedup": {
+      "name": "reference_frozen_dedup",
+      "n": 93494,
+      "train_n": 46500,
+      "test_n": 46994,
+      "test_pos": 2178,
+      "n_features": 28,
+      "dropped": [],
+      "roc_auc": {
+        "point": 0.7203,
+        "lo": 0.7091,
+        "hi": 0.7316,
+        "n_boot": 2000,
+        "n_pos": 2178,
+        "n_neg": 44816
+      }
+    }
+  }
+}

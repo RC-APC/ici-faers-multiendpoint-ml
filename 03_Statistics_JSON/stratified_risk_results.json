@@ -1,0 +1,889 @@
+{
+  "analysis": "stratified risk analysis (exact MedDRA PT endpoints; supplementary)",
+  "data_sha256": "e4f6c2a115442fc3c76bcacd20351855e3799e0fea06e4fddaa59bccfcb3ed38",
+  "n_dedup": 93494,
+  "n_features": 28,
+  "split": {
+    "train_n": 46500,
+    "test_n": 46994,
+    "train_years": "2019-2022",
+    "test_years": "2023-2026"
+  },
+  "risk_contrast_definition": {
+    "overall": "top tertile vs bottom tertile of model-predicted probability in the temporal test set",
+    "stratum_C": "top half vs bottom half (median split) of model-predicted probability within stratum C",
+    "strata_AB": "top half vs bottom half (median split) of model-predicted probability within stratum A or B",
+    "interpretation": "observed endpoint prevalence in each predicted-risk band; exploratory risk-phenotype evidence, NOT patient-level calibrated risk"
+  },
+  "endpoints": {
+    "drug_ineffective": {
+      "family": "efficacy",
+      "n_positive_full": 3295,
+      "test_pos_full": 2178,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 1437,
+          "auc": 0.6536,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 474,
+          "auc": 0.7466,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 267,
+          "auc": 0.6814,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 1325,
+          "high_rate": 0.0846,
+          "low_n": 15667,
+          "low_pos": 248,
+          "low_rate": 0.0158,
+          "abs_diff": 0.0688,
+          "rr": 5.343,
+          "rr_lo": 4.674,
+          "rr_hi": 6.108
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20912,
+          "high_pos": 981,
+          "high_rate": 0.0469,
+          "low_n": 20911,
+          "low_pos": 456,
+          "low_rate": 0.0218,
+          "abs_diff": 0.0251,
+          "rr": 2.151,
+          "rr_lo": 1.928,
+          "rr_hi": 2.4
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2076,
+          "high_pos": 378,
+          "high_rate": 0.1821,
+          "low_n": 2074,
+          "low_pos": 96,
+          "low_rate": 0.0463,
+          "abs_diff": 0.1358,
+          "rr": 3.934,
+          "rr_lo": 3.171,
+          "rr_hi": 4.88
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 512,
+          "high_pos": 180,
+          "high_rate": 0.3516,
+          "low_n": 509,
+          "low_pos": 87,
+          "low_rate": 0.1709,
+          "abs_diff": 0.1806,
+          "rr": 2.057,
+          "rr_lo": 1.643,
+          "rr_hi": 2.575
+        }
+      }
+    },
+    "disease_progression": {
+      "family": "efficacy",
+      "n_positive_full": 2418,
+      "test_pos_full": 1606,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 1424,
+          "auc": 0.6995,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 136,
+          "auc": 0.6821,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 46,
+          "auc": 0.6759,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15666,
+          "high_pos": 1003,
+          "high_rate": 0.064,
+          "low_n": 15677,
+          "low_pos": 181,
+          "low_rate": 0.0115,
+          "abs_diff": 0.0525,
+          "rr": 5.545,
+          "rr_lo": 4.741,
+          "rr_hi": 6.486
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20912,
+          "high_pos": 1107,
+          "high_rate": 0.0529,
+          "low_n": 20911,
+          "low_pos": 317,
+          "low_rate": 0.0152,
+          "abs_diff": 0.0378,
+          "rr": 3.492,
+          "rr_lo": 3.087,
+          "rr_hi": 3.95
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 100,
+          "high_rate": 0.0482,
+          "low_n": 2075,
+          "low_pos": 36,
+          "low_rate": 0.0173,
+          "abs_diff": 0.0308,
+          "rr": 2.778,
+          "rr_lo": 1.907,
+          "rr_hi": 4.046
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 33,
+          "high_rate": 0.0646,
+          "low_n": 510,
+          "low_pos": 13,
+          "low_rate": 0.0255,
+          "abs_diff": 0.0391,
+          "rr": 2.533,
+          "rr_lo": 1.349,
+          "rr_hi": 4.757
+        }
+      }
+    },
+    "neoplasm_progression": {
+      "family": "efficacy",
+      "n_positive_full": 5489,
+      "test_pos_full": 2612,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 2483,
+          "auc": 0.719,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 116,
+          "auc": 0.7721,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 13,
+          "auc": 0.4712,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 1696,
+          "high_rate": 0.1083,
+          "low_n": 15676,
+          "low_pos": 265,
+          "low_rate": 0.0169,
+          "abs_diff": 0.0914,
+          "rr": 6.404,
+          "rr_lo": 5.637,
+          "rr_hi": 7.276
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20912,
+          "high_pos": 1994,
+          "high_rate": 0.0954,
+          "low_n": 20911,
+          "low_pos": 489,
+          "low_rate": 0.0234,
+          "abs_diff": 0.072,
+          "rr": 4.078,
+          "rr_lo": 3.7,
+          "rr_hi": 4.493
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 102,
+          "high_rate": 0.0492,
+          "low_n": 2075,
+          "low_pos": 14,
+          "low_rate": 0.0067,
+          "abs_diff": 0.0424,
+          "rr": 7.286,
+          "rr_lo": 4.181,
+          "rr_hi": 12.695
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 6,
+          "high_rate": 0.0117,
+          "low_n": 510,
+          "low_pos": 7,
+          "low_rate": 0.0137,
+          "abs_diff": -0.002,
+          "rr": 0.855,
+          "rr_lo": 0.289,
+          "rr_hi": 2.528
+        }
+      }
+    },
+    "ir_colitis": {
+      "family": "irae",
+      "n_positive_full": 4032,
+      "test_pos_full": 2007,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 1788,
+          "auc": 0.686,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 151,
+          "auc": 0.6424,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 68,
+          "auc": 0.6926,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15667,
+          "high_pos": 1162,
+          "high_rate": 0.0742,
+          "low_n": 15665,
+          "low_pos": 343,
+          "low_rate": 0.0219,
+          "abs_diff": 0.0523,
+          "rr": 3.387,
+          "rr_lo": 3.009,
+          "rr_hi": 3.813
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20922,
+          "high_pos": 1276,
+          "high_rate": 0.061,
+          "low_n": 20901,
+          "low_pos": 512,
+          "low_rate": 0.0245,
+          "abs_diff": 0.0365,
+          "rr": 2.49,
+          "rr_lo": 2.251,
+          "rr_hi": 2.754
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 99,
+          "high_rate": 0.0477,
+          "low_n": 2075,
+          "low_pos": 52,
+          "low_rate": 0.0251,
+          "abs_diff": 0.0227,
+          "rr": 1.904,
+          "rr_lo": 1.369,
+          "rr_hi": 2.649
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 49,
+          "high_rate": 0.0959,
+          "low_n": 510,
+          "low_pos": 19,
+          "low_rate": 0.0373,
+          "abs_diff": 0.0586,
+          "rr": 2.574,
+          "rr_lo": 1.537,
+          "rr_hi": 4.309
+        }
+      }
+    },
+    "ir_pneumonitis": {
+      "family": "irae",
+      "n_positive_full": 2656,
+      "test_pos_full": 1171,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 1027,
+          "auc": 0.6625,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 128,
+          "auc": 0.5828,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 16,
+          "auc": 0.6728,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 642,
+          "high_rate": 0.041,
+          "low_n": 15668,
+          "low_pos": 214,
+          "low_rate": 0.0137,
+          "abs_diff": 0.0273,
+          "rr": 3.001,
+          "rr_lo": 2.575,
+          "rr_hi": 3.497
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20920,
+          "high_pos": 711,
+          "high_rate": 0.034,
+          "low_n": 20903,
+          "low_pos": 316,
+          "low_rate": 0.0151,
+          "abs_diff": 0.0189,
+          "rr": 2.248,
+          "rr_lo": 1.972,
+          "rr_hi": 2.563
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 82,
+          "high_rate": 0.0395,
+          "low_n": 2075,
+          "low_pos": 46,
+          "low_rate": 0.0222,
+          "abs_diff": 0.0173,
+          "rr": 1.783,
+          "rr_lo": 1.249,
+          "rr_hi": 2.545
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 11,
+          "high_rate": 0.0215,
+          "low_n": 510,
+          "low_pos": 5,
+          "low_rate": 0.0098,
+          "abs_diff": 0.0117,
+          "rr": 2.196,
+          "rr_lo": 0.768,
+          "rr_hi": 6.275
+        }
+      }
+    },
+    "ir_hepatitis": {
+      "family": "irae",
+      "n_positive_full": 2514,
+      "test_pos_full": 1346,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 1177,
+          "auc": 0.6763,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 117,
+          "auc": 0.6495,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 52,
+          "auc": 0.5122,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 761,
+          "high_rate": 0.0486,
+          "low_n": 15665,
+          "low_pos": 257,
+          "low_rate": 0.0164,
+          "abs_diff": 0.0322,
+          "rr": 2.961,
+          "rr_lo": 2.575,
+          "rr_hi": 3.405
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20913,
+          "high_pos": 844,
+          "high_rate": 0.0404,
+          "low_n": 20910,
+          "low_pos": 333,
+          "low_rate": 0.0159,
+          "abs_diff": 0.0244,
+          "rr": 2.534,
+          "rr_lo": 2.236,
+          "rr_hi": 2.873
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2076,
+          "high_pos": 78,
+          "high_rate": 0.0376,
+          "low_n": 2074,
+          "low_pos": 39,
+          "low_rate": 0.0188,
+          "abs_diff": 0.0188,
+          "rr": 1.998,
+          "rr_lo": 1.367,
+          "rr_hi": 2.92
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 26,
+          "high_rate": 0.0509,
+          "low_n": 510,
+          "low_pos": 26,
+          "low_rate": 0.051,
+          "abs_diff": -0.0001,
+          "rr": 0.998,
+          "rr_lo": 0.588,
+          "rr_hi": 1.695
+        }
+      }
+    },
+    "ir_thyroiditis": {
+      "family": "irae",
+      "n_positive_full": 4191,
+      "test_pos_full": 2577,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 2382,
+          "auc": 0.7544,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 174,
+          "auc": 0.7254,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 21,
+          "auc": 0.7741,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15671,
+          "high_pos": 1757,
+          "high_rate": 0.1121,
+          "low_n": 15665,
+          "low_pos": 211,
+          "low_rate": 0.0135,
+          "abs_diff": 0.0986,
+          "rr": 8.324,
+          "rr_lo": 7.229,
+          "rr_hi": 9.585
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20917,
+          "high_pos": 1982,
+          "high_rate": 0.0948,
+          "low_n": 20906,
+          "low_pos": 400,
+          "low_rate": 0.0191,
+          "abs_diff": 0.0756,
+          "rr": 4.952,
+          "rr_lo": 4.456,
+          "rr_hi": 5.505
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 139,
+          "high_rate": 0.067,
+          "low_n": 2075,
+          "low_pos": 35,
+          "low_rate": 0.0169,
+          "abs_diff": 0.0501,
+          "rr": 3.971,
+          "rr_lo": 2.755,
+          "rr_hi": 5.725
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 18,
+          "high_rate": 0.0352,
+          "low_n": 510,
+          "low_pos": 3,
+          "low_rate": 0.0059,
+          "abs_diff": 0.0293,
+          "rr": 5.988,
+          "rr_lo": 1.775,
+          "rr_hi": 20.204
+        }
+      }
+    },
+    "infection": {
+      "family": "toxicity",
+      "n_positive_full": 5568,
+      "test_pos_full": 2393,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 1890,
+          "auc": 0.741,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 364,
+          "auc": 0.6888,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 139,
+          "auc": 0.6975,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 1596,
+          "high_rate": 0.1019,
+          "low_n": 15665,
+          "low_pos": 221,
+          "low_rate": 0.0141,
+          "abs_diff": 0.0878,
+          "rr": 7.222,
+          "rr_lo": 6.285,
+          "rr_hi": 8.298
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20929,
+          "high_pos": 1569,
+          "high_rate": 0.075,
+          "low_n": 20894,
+          "low_pos": 321,
+          "low_rate": 0.0154,
+          "abs_diff": 0.0596,
+          "rr": 4.88,
+          "rr_lo": 4.334,
+          "rr_hi": 5.494
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2076,
+          "high_pos": 264,
+          "high_rate": 0.1272,
+          "low_n": 2074,
+          "low_pos": 100,
+          "low_rate": 0.0482,
+          "abs_diff": 0.079,
+          "rr": 2.637,
+          "rr_lo": 2.112,
+          "rr_hi": 3.293
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 99,
+          "high_rate": 0.1937,
+          "low_n": 510,
+          "low_pos": 40,
+          "low_rate": 0.0784,
+          "abs_diff": 0.1153,
+          "rr": 2.47,
+          "rr_lo": 1.747,
+          "rr_hi": 3.492
+        }
+      }
+    },
+    "hyperglycemia": {
+      "family": "toxicity",
+      "n_positive_full": 1908,
+      "test_pos_full": 931,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 823,
+          "auc": 0.6481,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 92,
+          "auc": 0.616,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 16,
+          "auc": 0.8747,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 520,
+          "high_rate": 0.0332,
+          "low_n": 15732,
+          "low_pos": 194,
+          "low_rate": 0.0123,
+          "abs_diff": 0.0209,
+          "rr": 2.692,
+          "rr_lo": 2.286,
+          "rr_hi": 3.17
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20921,
+          "high_pos": 569,
+          "high_rate": 0.0272,
+          "low_n": 20902,
+          "low_pos": 254,
+          "low_rate": 0.0122,
+          "abs_diff": 0.015,
+          "rr": 2.238,
+          "rr_lo": 1.933,
+          "rr_hi": 2.592
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 58,
+          "high_rate": 0.028,
+          "low_n": 2075,
+          "low_pos": 34,
+          "low_rate": 0.0164,
+          "abs_diff": 0.0116,
+          "rr": 1.706,
+          "rr_lo": 1.122,
+          "rr_hi": 2.594
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 15,
+          "high_rate": 0.0294,
+          "low_n": 510,
+          "low_pos": 1,
+          "low_rate": 0.002,
+          "abs_diff": 0.0274,
+          "rr": 14.971,
+          "rr_lo": 1.985,
+          "rr_hi": 112.917
+        }
+      }
+    },
+    "adrenal_insufficiency": {
+      "family": "toxicity",
+      "n_positive_full": 1589,
+      "test_pos_full": 948,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 867,
+          "auc": 0.6532,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 66,
+          "auc": 0.6132,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 15,
+          "auc": 0.8705,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 506,
+          "high_rate": 0.0323,
+          "low_n": 15668,
+          "low_pos": 166,
+          "low_rate": 0.0106,
+          "abs_diff": 0.0217,
+          "rr": 3.049,
+          "rr_lo": 2.562,
+          "rr_hi": 3.628
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20924,
+          "high_pos": 594,
+          "high_rate": 0.0284,
+          "low_n": 20899,
+          "low_pos": 273,
+          "low_rate": 0.0131,
+          "abs_diff": 0.0153,
+          "rr": 2.173,
+          "rr_lo": 1.885,
+          "rr_hi": 2.505
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 44,
+          "high_rate": 0.0212,
+          "low_n": 2075,
+          "low_pos": 22,
+          "low_rate": 0.0106,
+          "abs_diff": 0.0106,
+          "rr": 2.0,
+          "rr_lo": 1.203,
+          "rr_hi": 3.324
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 12,
+          "high_rate": 0.0235,
+          "low_n": 510,
+          "low_pos": 3,
+          "low_rate": 0.0059,
+          "abs_diff": 0.0176,
+          "rr": 3.992,
+          "rr_lo": 1.133,
+          "rr_hi": 14.063
+        }
+      }
+    },
+    "death": {
+      "family": "reference",
+      "n_positive_full": 6877,
+      "test_pos_full": 3438,
+      "stratified_auc": {
+        "A": {
+          "n": 41823,
+          "n_pos": 3212,
+          "auc": 0.651,
+          "status": "estimable"
+        },
+        "B": {
+          "n": 4150,
+          "n_pos": 188,
+          "auc": 0.6916,
+          "status": "estimable"
+        },
+        "C": {
+          "n": 1021,
+          "n_pos": 38,
+          "auc": 0.648,
+          "status": "estimable"
+        }
+      },
+      "risk_contrast": {
+        "overall_tertile": {
+          "scheme": "tertile",
+          "high_n": 15665,
+          "high_pos": 2057,
+          "high_rate": 0.1313,
+          "low_n": 15688,
+          "low_pos": 585,
+          "low_rate": 0.0373,
+          "abs_diff": 0.094,
+          "rr": 3.521,
+          "rr_lo": 3.221,
+          "rr_hi": 3.85
+        },
+        "stratum_A_median": {
+          "scheme": "median",
+          "high_n": 20912,
+          "high_pos": 2345,
+          "high_rate": 0.1121,
+          "low_n": 20911,
+          "low_pos": 867,
+          "low_rate": 0.0415,
+          "abs_diff": 0.0707,
+          "rr": 2.705,
+          "rr_lo": 2.508,
+          "rr_hi": 2.917
+        },
+        "stratum_B_median": {
+          "scheme": "median",
+          "high_n": 2075,
+          "high_pos": 133,
+          "high_rate": 0.0641,
+          "low_n": 2075,
+          "low_pos": 55,
+          "low_rate": 0.0265,
+          "abs_diff": 0.0376,
+          "rr": 2.418,
+          "rr_lo": 1.777,
+          "rr_hi": 3.291
+        },
+        "stratum_C_median": {
+          "scheme": "median",
+          "high_n": 511,
+          "high_pos": 24,
+          "high_rate": 0.047,
+          "low_n": 510,
+          "low_pos": 14,
+          "low_rate": 0.0275,
+          "abs_diff": 0.0195,
+          "rr": 1.711,
+          "rr_lo": 0.895,
+          "rr_hi": 3.27
+        }
+      }
+    }
+  }
+}

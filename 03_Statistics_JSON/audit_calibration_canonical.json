@@ -1,0 +1,221 @@
+{
+  "methods_note": "Platt calibrator unified across all calibration scripts: LogisticRegression(C=1e6, solver=lbfgs, max_iter=1000) fitted on logit of training OOF predictions only (5-fold, seed 42); test labels never used for fitting/tuning. Row order fixed by sorted(dedup_keep). Decile bins by pandas qcut of rank(method=\"first\") (equal-count bins). Brier CIs and the raw-vs-Platt difference use a PAIRED bootstrap (identical resample index for both models). All test-set calibration statistics are descriptive.",
+  "platt_params": {
+    "C": 1000000.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "a": 1.052032,
+    "b": -3.39868
+  },
+  "test_n": 46994,
+  "test_pos": 2178,
+  "test_prevalence": 0.0463,
+  "brier_const_baseline": 0.0442,
+  "mean_pred_raw": 0.4394,
+  "mean_pred_platt": 0.0443,
+  "auc_raw": 0.7203,
+  "auc_platt": 0.7203,
+  "brier_raw": {
+    "point": 0.2389,
+    "lo": 0.237,
+    "hi": 0.2407
+  },
+  "brier_platt": {
+    "point": 0.0418,
+    "lo": 0.0402,
+    "hi": 0.0434
+  },
+  "brier_difference_raw_minus_platt": {
+    "point": 0.1971,
+    "lo": 0.1947,
+    "hi": 0.1995
+  },
+  "brier_skill_platt": 0.0547,
+  "cal_raw": {
+    "slope": 0.76,
+    "slope_lo": 0.7178,
+    "slope_hi": 0.8034,
+    "intercept": -3.1385,
+    "citl_alpha": -3.3045,
+    "citl_lo": -3.3522,
+    "citl_hi": -3.2596
+  },
+  "cal_platt": {
+    "slope": 0.7239,
+    "slope_lo": 0.6834,
+    "slope_hi": 0.7639,
+    "intercept": -0.6811,
+    "citl_alpha": 0.053,
+    "citl_lo": 0.005,
+    "citl_hi": 0.0988
+  },
+  "cal_oof_train": {
+    "slope": 1.052,
+    "intercept": -3.3987,
+    "citl_alpha": -3.3766
+  },
+  "curve_raw_deciles": [
+    {
+      "bin": 1,
+      "n": 4700,
+      "mean_pred": 0.0544,
+      "obs_rate": 0.0079,
+      "obs_lo": 0.0054,
+      "obs_hi": 0.0106
+    },
+    {
+      "bin": 2,
+      "n": 4699,
+      "mean_pred": 0.1371,
+      "obs_rate": 0.0074,
+      "obs_lo": 0.005,
+      "obs_hi": 0.0102
+    },
+    {
+      "bin": 3,
+      "n": 4699,
+      "mean_pred": 0.2338,
+      "obs_rate": 0.027,
+      "obs_lo": 0.0224,
+      "obs_hi": 0.0318
+    },
+    {
+      "bin": 4,
+      "n": 4700,
+      "mean_pred": 0.3374,
+      "obs_rate": 0.0272,
+      "obs_lo": 0.0227,
+      "obs_hi": 0.0316
+    },
+    {
+      "bin": 5,
+      "n": 4699,
+      "mean_pred": 0.4155,
+      "obs_rate": 0.0464,
+      "obs_lo": 0.0403,
+      "obs_hi": 0.0523
+    },
+    {
+      "bin": 6,
+      "n": 4699,
+      "mean_pred": 0.4937,
+      "obs_rate": 0.0398,
+      "obs_lo": 0.0342,
+      "obs_hi": 0.0453
+    },
+    {
+      "bin": 7,
+      "n": 4700,
+      "mean_pred": 0.5676,
+      "obs_rate": 0.0385,
+      "obs_lo": 0.0332,
+      "obs_hi": 0.0439
+    },
+    {
+      "bin": 8,
+      "n": 4699,
+      "mean_pred": 0.6333,
+      "obs_rate": 0.0447,
+      "obs_lo": 0.0389,
+      "obs_hi": 0.0509
+    },
+    {
+      "bin": 9,
+      "n": 4699,
+      "mean_pred": 0.6949,
+      "obs_rate": 0.0587,
+      "obs_lo": 0.0525,
+      "obs_hi": 0.0656
+    },
+    {
+      "bin": 10,
+      "n": 4700,
+      "mean_pred": 0.8266,
+      "obs_rate": 0.1657,
+      "obs_lo": 0.1547,
+      "obs_hi": 0.1759
+    }
+  ],
+  "curve_platt_deciles": [
+    {
+      "bin": 1,
+      "n": 4700,
+      "mean_pred": 0.0017,
+      "obs_rate": 0.0079,
+      "obs_lo": 0.0054,
+      "obs_hi": 0.0106
+    },
+    {
+      "bin": 2,
+      "n": 4699,
+      "mean_pred": 0.0048,
+      "obs_rate": 0.0074,
+      "obs_lo": 0.005,
+      "obs_hi": 0.0102
+    },
+    {
+      "bin": 3,
+      "n": 4699,
+      "mean_pred": 0.0096,
+      "obs_rate": 0.027,
+      "obs_lo": 0.0224,
+      "obs_hi": 0.0318
+    },
+    {
+      "bin": 4,
+      "n": 4700,
+      "mean_pred": 0.0162,
+      "obs_rate": 0.0272,
+      "obs_lo": 0.0227,
+      "obs_hi": 0.0316
+    },
+    {
+      "bin": 5,
+      "n": 4699,
+      "mean_pred": 0.0229,
+      "obs_rate": 0.0464,
+      "obs_lo": 0.0403,
+      "obs_hi": 0.0523
+    },
+    {
+      "bin": 6,
+      "n": 4699,
+      "mean_pred": 0.0316,
+      "obs_rate": 0.0398,
+      "obs_lo": 0.0342,
+      "obs_hi": 0.0453
+    },
+    {
+      "bin": 7,
+      "n": 4700,
+      "mean_pred": 0.0427,
+      "obs_rate": 0.0385,
+      "obs_lo": 0.0332,
+      "obs_hi": 0.0439
+    },
+    {
+      "bin": 8,
+      "n": 4699,
+      "mean_pred": 0.0562,
+      "obs_rate": 0.0447,
+      "obs_lo": 0.0389,
+      "obs_hi": 0.0509
+    },
+    {
+      "bin": 9,
+      "n": 4699,
+      "mean_pred": 0.0741,
+      "obs_rate": 0.0587,
+      "obs_lo": 0.0525,
+      "obs_hi": 0.0656
+    },
+    {
+      "bin": 10,
+      "n": 4700,
+      "mean_pred": 0.1827,
+      "obs_rate": 0.1657,
+      "obs_lo": 0.1547,
+      "obs_hi": 0.1759
+    }
+  ]
+}

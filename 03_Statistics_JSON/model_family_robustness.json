@@ -1,0 +1,108 @@
+{
+  "seed": 42,
+  "bootstrap": 2000,
+  "test_n": 46994,
+  "test_pos": 2178,
+  "features": 28,
+  "primary_endpoint": "drug_ineffective",
+  "model_family": {
+    "HGB frozen (reference)": {
+      "auc": 0.7203,
+      "ci95": [
+        0.7096,
+        0.731
+      ],
+      "delta_vs_hgb": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "fit_seconds": 121.05
+    },
+    "LightGBM": {
+      "auc": 0.7119,
+      "ci95": [
+        0.7008,
+        0.7229
+      ],
+      "delta_vs_hgb": -0.0084,
+      "delta_ci95": [
+        -0.0122,
+        -0.0047
+      ],
+      "fit_seconds": 124.13
+    },
+    "XGBoost": {
+      "auc": 0.704,
+      "ci95": [
+        0.6931,
+        0.715
+      ],
+      "delta_vs_hgb": -0.0163,
+      "delta_ci95": [
+        -0.0204,
+        -0.0121
+      ],
+      "fit_seconds": 129.89
+    },
+    "RandomForest": {
+      "auc": 0.7038,
+      "ci95": [
+        0.6935,
+        0.7137
+      ],
+      "delta_vs_hgb": -0.0166,
+      "delta_ci95": [
+        -0.0227,
+        -0.0099
+      ],
+      "fit_seconds": 135.95
+    },
+    "HGB default schedule, max_leaf_nodes=15": {
+      "auc": 0.7213,
+      "ci95": [
+        0.7101,
+        0.7315
+      ],
+      "delta_vs_hgb": 0.0009,
+      "delta_ci95": [
+        -0.0026,
+        0.0042
+      ],
+      "fit_seconds": 126.03,
+      "note": "scikit-learn defaults (max_iter=100, learning_rate=0.1, l2_regularization=0) with max_leaf_nodes set to 15; not identical to frozen schedule"
+    },
+    "HGB default schedule, max_leaf_nodes=31": {
+      "auc": 0.7113,
+      "ci95": [
+        0.7004,
+        0.7222
+      ],
+      "delta_vs_hgb": -0.009,
+      "delta_ci95": [
+        -0.0135,
+        -0.0049
+      ],
+      "fit_seconds": 126.64,
+      "note": "scikit-learn defaults (max_iter=100, learning_rate=0.1, l2_regularization=0) with max_leaf_nodes set to 31; not identical to frozen schedule"
+    }
+  },
+  "age_imputation": {
+    "frozen_imputation_constant": 64,
+    "full_cohort_observed_age_median": 64.0,
+    "development_observed_age_median": 65.0,
+    "missing_age_count": 19609,
+    "sens_auc": 0.7228,
+    "sens_ci95": [
+      0.712,
+      0.7333
+    ],
+    "delta_vs_frozen": 0.0024,
+    "delta_ci95": [
+      0.0005,
+      0.0045
+    ],
+    "definition": "missing age imputed to development-set observed median (65 years) instead of frozen full-cohort median (64 years); frozen HGB schedule refitted"
+  },
+  "schedule_note": "The frozen HGB used max_iter=150, learning_rate=0.08, max_leaf_nodes=15, l2_regularization=1.0. The two capacity variants in this audit were fitted with scikit-learn defaults (max_iter=100, learning_rate=0.1, l2_regularization=0) and only max_leaf_nodes changed; they therefore evaluate capacity under a different default schedule, not a controlled one-parameter perturbation of the frozen model."
+}

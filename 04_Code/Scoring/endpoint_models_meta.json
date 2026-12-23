@@ -1,0 +1,204 @@
+{
+  "name": "Endpoint classifier bundle",
+  "n_features": 28,
+  "features": [
+    "sex_male",
+    "sex_female",
+    "year",
+    "n_ae",
+    "n_drugs",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+  ],
+  "seed": 42,
+  "model": "HistGradientBoostingClassifier(max_iter=150, learning_rate=0.08, max_leaf_nodes=15, l2_regularization=1.0, class_weight=balanced, early_stopping=False)",
+  "train_years": "2019-2022",
+  "test_years": "2023-2026",
+  "data_sha256": "e4f6c2a115442fc3c76bcacd20351855e3799e0fea06e4fddaa59bccfcb3ed38",
+  "endpoints": {
+    "drug_ineffective": {
+      "family": "efficacy",
+      "positive_full": 3295,
+      "test_prevalence": 0.046346,
+      "test_pred_q33": 0.323527,
+      "test_pred_q67": 0.580321,
+      "test_pred_median": 0.455151
+    },
+    "disease_progression": {
+      "family": "efficacy",
+      "positive_full": 2418,
+      "test_prevalence": 0.034175,
+      "test_pred_q33": 0.361348,
+      "test_pred_q67": 0.632438,
+      "test_pred_median": 0.514195
+    },
+    "neoplasm_progression": {
+      "family": "efficacy",
+      "positive_full": 5489,
+      "test_prevalence": 0.055582,
+      "test_pred_q33": 0.232949,
+      "test_pred_q67": 0.498577,
+      "test_pred_median": 0.335677
+    },
+    "ir_colitis": {
+      "family": "irae",
+      "positive_full": 4032,
+      "test_prevalence": 0.042708,
+      "test_pred_q33": 0.307078,
+      "test_pred_q67": 0.397369,
+      "test_pred_median": 0.347511
+    },
+    "ir_pneumonitis": {
+      "family": "irae",
+      "positive_full": 2656,
+      "test_prevalence": 0.024918,
+      "test_pred_q33": 0.31547,
+      "test_pred_q67": 0.426167,
+      "test_pred_median": 0.365137
+    },
+    "ir_hepatitis": {
+      "family": "irae",
+      "positive_full": 2514,
+      "test_prevalence": 0.028642,
+      "test_pred_q33": 0.293645,
+      "test_pred_q67": 0.436376,
+      "test_pred_median": 0.37061
+    },
+    "ir_thyroiditis": {
+      "family": "irae",
+      "positive_full": 4191,
+      "test_prevalence": 0.054837,
+      "test_pred_q33": 0.246737,
+      "test_pred_q67": 0.537834,
+      "test_pred_median": 0.393183
+    },
+    "infection": {
+      "family": "toxicity",
+      "positive_full": 5568,
+      "test_prevalence": 0.050921,
+      "test_pred_q33": 0.259162,
+      "test_pred_q67": 0.466721,
+      "test_pred_median": 0.355591
+    },
+    "hyperglycemia": {
+      "family": "toxicity",
+      "positive_full": 1908,
+      "test_prevalence": 0.019811,
+      "test_pred_q33": 0.252425,
+      "test_pred_q67": 0.426313,
+      "test_pred_median": 0.331556
+    },
+    "adrenal_insufficiency": {
+      "family": "toxicity",
+      "positive_full": 1589,
+      "test_prevalence": 0.020173,
+      "test_pred_q33": 0.239997,
+      "test_pred_q67": 0.435275,
+      "test_pred_median": 0.342551
+    },
+    "death": {
+      "family": "reference",
+      "positive_full": 6877,
+      "test_prevalence": 0.073158,
+      "test_pred_q33": 0.291102,
+      "test_pred_q67": 0.457949,
+      "test_pred_median": 0.355287
+    }
+  },
+  "verification": {
+    "drug_ineffective": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.7203,
+      "auc_frozen": 0.7203,
+      "auc_abs_diff": 4.8e-05
+    },
+    "disease_progression": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6956,
+      "auc_frozen": 0.6956,
+      "auc_abs_diff": 4.5e-05
+    },
+    "neoplasm_progression": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.7285,
+      "auc_frozen": 0.7285,
+      "auc_abs_diff": 4.7e-05
+    },
+    "ir_colitis": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6819,
+      "auc_frozen": 0.6819,
+      "auc_abs_diff": 4.4e-05
+    },
+    "ir_pneumonitis": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6547,
+      "auc_frozen": 0.6547,
+      "auc_abs_diff": 4.2e-05
+    },
+    "ir_hepatitis": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6626,
+      "auc_frozen": 0.6626,
+      "auc_abs_diff": 4.6e-05
+    },
+    "ir_thyroiditis": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.7537,
+      "auc_frozen": 0.7537,
+      "auc_abs_diff": 4e-05
+    },
+    "infection": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.7378,
+      "auc_frozen": 0.7378,
+      "auc_abs_diff": 4.4e-05
+    },
+    "hyperglycemia": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6478,
+      "auc_frozen": 0.6478,
+      "auc_abs_diff": 2.9e-05
+    },
+    "adrenal_insufficiency": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6579,
+      "auc_frozen": 0.6579,
+      "auc_abs_diff": 3.7e-05
+    },
+    "death": {
+      "sorted_pred_max_abs_diff": 0.0,
+      "auc_retrained": 0.6619,
+      "auc_frozen": 0.6619,
+      "auc_abs_diff": 3.1e-05
+    }
+  },
+  "primary_platt": {
+    "endpoint": "drug_ineffective",
+    "a": 1.0520315999868757,
+    "b": -3.398680192767123,
+    "formula": "sigmoid(a*logit(p)+b)",
+    "source": "03_build_features_and_calibration.py"
+  }
+}

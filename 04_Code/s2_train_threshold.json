@@ -1,0 +1,16 @@
+{
+  "threshold_definition": "95th percentile of n_ae computed on TRAINING reports only",
+  "label_definition": "frozen main-analysis y (substring match: drug ineffective in any AE term)",
+  "threshold_value": 9.0,
+  "train_n": 44437,
+  "test_n": 44651,
+  "test_pos": 2067,
+  "roc_auc": {
+    "point": 0.7159,
+    "lo": 0.7047,
+    "hi": 0.727,
+    "n_boot": 2000,
+    "n_pos": 2067,
+    "n_neg": 42584
+  }
+}

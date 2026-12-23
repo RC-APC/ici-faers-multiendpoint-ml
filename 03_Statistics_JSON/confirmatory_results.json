@@ -1,0 +1,835 @@
+{
+  "analysis": "frozen confirmatory",
+  "primary_endpoint": "drug_ineffective",
+  "data_sha256": "e4f6c2a115442fc3c76bcacd20351855e3799e0fea06e4fddaa59bccfcb3ed38",
+  "n_raw": 98012,
+  "n_dedup": 93494,
+  "n_removed": 4518,
+  "split": {
+    "train_n": 46500,
+    "test_n": 46994,
+    "train_years": "2019-2022",
+    "test_years": "2023-2026"
+  },
+  "groupN_all": {
+    "A": 81528,
+    "B": 10009,
+    "C": 1957
+  },
+  "groupN_test": {
+    "A": 41823,
+    "B": 4150,
+    "C": 1021
+  },
+  "n_features": 28,
+  "features": [
+    "sex_male",
+    "sex_female",
+    "year",
+    "n_ae",
+    "n_drugs",
+    "group_B",
+    "group_C",
+    "any_immunosupp",
+    "ind_chronic_immune",
+    "ind_cancer",
+    "age_years",
+    "age_missing",
+    "gc_dexamethasone",
+    "gc_prednisone",
+    "gc_prednisolone",
+    "gc_methylprednisolone",
+    "gc_hydrocortisone",
+    "gc_cortisone",
+    "gc_betamethasone",
+    "gc_deflazacort",
+    "ici_nivolumab",
+    "ici_pembrolizumab",
+    "ici_atezolizumab",
+    "ici_ipilimumab",
+    "ici_durvalumab",
+    "ici_avelumab",
+    "ici_cemiplimab",
+    "ici_tremelimumab"
+  ],
+  "bootstrap": {
+    "B": 2000,
+    "seed": 42,
+    "method": "stratified percentile bootstrap; roc_auc_score recomputed on each resampled (y,p) pair; predictions frozen; B=2000; seed=42"
+  },
+  "decision_rule_H1": "claim B>A if paired-bootstrap 95% CI lower bound > 0; claim magnitude >=0.05 only if lower bound >=0.05; else downgrade to descriptive",
+  "endpoints": {
+    "drug_ineffective": {
+      "family": "efficacy",
+      "n_positive": 3295,
+      "prevalence": 0.0352,
+      "test_pos": 2178,
+      "test_prevalence": 0.0463,
+      "roc_auc": {
+        "point": 0.7203,
+        "lo": 0.7096,
+        "hi": 0.731,
+        "n_boot": 2000,
+        "n_pos": 2178,
+        "n_neg": 44816
+      },
+      "pr_auc": 0.1623,
+      "brier": 0.2389,
+      "stratified": {
+        "A": {
+          "point": 0.6536,
+          "lo": 0.6402,
+          "hi": 0.6668,
+          "n_boot": 2000,
+          "n_pos": 1437,
+          "n_neg": 40386
+        },
+        "B": {
+          "point": 0.7466,
+          "lo": 0.724,
+          "hi": 0.7686,
+          "n_boot": 2000,
+          "n_pos": 474,
+          "n_neg": 3676
+        },
+        "C": {
+          "point": 0.6814,
+          "lo": 0.6466,
+          "hi": 0.7148,
+          "n_boot": 2000,
+          "n_pos": 267,
+          "n_neg": 754
+        }
+      },
+      "lr_auc": 0.6501,
+      "shap_top8": [
+        "n_ae",
+        "n_drugs",
+        "year",
+        "ici_ipilimumab",
+        "age_years",
+        "ici_nivolumab",
+        "gc_prednisolone",
+        "ici_atezolizumab"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.6605,
+        "n_drugs": 0.4806,
+        "year": 0.4165,
+        "ici_ipilimumab": 0.1699,
+        "age_years": 0.1295,
+        "ici_nivolumab": 0.1066,
+        "gc_prednisolone": 0.0802,
+        "ici_atezolizumab": 0.0725
+      }
+    },
+    "disease_progression": {
+      "family": "efficacy",
+      "n_positive": 2418,
+      "prevalence": 0.0259,
+      "test_pos": 1606,
+      "test_prevalence": 0.0342,
+      "roc_auc": {
+        "point": 0.6956,
+        "lo": 0.6835,
+        "hi": 0.7071,
+        "n_boot": 2000,
+        "n_pos": 1606,
+        "n_neg": 45388
+      },
+      "pr_auc": 0.0669,
+      "brier": 0.2796,
+      "stratified": {
+        "A": {
+          "point": 0.6995,
+          "lo": 0.6873,
+          "hi": 0.7115,
+          "n_boot": 2000,
+          "n_pos": 1424,
+          "n_neg": 40399
+        },
+        "B": {
+          "point": 0.6821,
+          "lo": 0.6366,
+          "hi": 0.726,
+          "n_boot": 2000,
+          "n_pos": 136,
+          "n_neg": 4014
+        },
+        "C": {
+          "point": 0.6759,
+          "lo": 0.5987,
+          "hi": 0.7553,
+          "n_boot": 2000,
+          "n_pos": 46,
+          "n_neg": 975
+        }
+      },
+      "lr_auc": 0.645,
+      "shap_top8": [
+        "n_ae",
+        "n_drugs",
+        "ici_ipilimumab",
+        "year",
+        "ici_nivolumab",
+        "ici_atezolizumab",
+        "age_years",
+        "ind_cancer"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.7097,
+        "n_drugs": 0.5982,
+        "ici_ipilimumab": 0.4641,
+        "year": 0.2806,
+        "ici_nivolumab": 0.2549,
+        "ici_atezolizumab": 0.2405,
+        "age_years": 0.198,
+        "ind_cancer": 0.1817
+      }
+    },
+    "neoplasm_progression": {
+      "family": "efficacy",
+      "n_positive": 5489,
+      "prevalence": 0.0587,
+      "test_pos": 2612,
+      "test_prevalence": 0.0556,
+      "roc_auc": {
+        "point": 0.7285,
+        "lo": 0.7194,
+        "hi": 0.7379,
+        "n_boot": 2000,
+        "n_pos": 2612,
+        "n_neg": 44382
+      },
+      "pr_auc": 0.1332,
+      "brier": 0.1911,
+      "stratified": {
+        "A": {
+          "point": 0.719,
+          "lo": 0.7092,
+          "hi": 0.7289,
+          "n_boot": 2000,
+          "n_pos": 2483,
+          "n_neg": 39340
+        },
+        "B": {
+          "point": 0.7721,
+          "lo": 0.7328,
+          "hi": 0.8104,
+          "n_boot": 2000,
+          "n_pos": 116,
+          "n_neg": 4034
+        },
+        "C": null
+      },
+      "lr_auc": 0.7303,
+      "shap_top8": [
+        "n_ae",
+        "ici_atezolizumab",
+        "n_drugs",
+        "age_years",
+        "ind_cancer",
+        "ici_nivolumab",
+        "year",
+        "ici_avelumab"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.6983,
+        "ici_atezolizumab": 0.52,
+        "n_drugs": 0.1488,
+        "age_years": 0.1382,
+        "ind_cancer": 0.1089,
+        "ici_nivolumab": 0.0945,
+        "year": 0.0838,
+        "ici_avelumab": 0.0751
+      }
+    },
+    "ir_colitis": {
+      "family": "irae",
+      "n_positive": 4032,
+      "prevalence": 0.0431,
+      "test_pos": 2007,
+      "test_prevalence": 0.0427,
+      "roc_auc": {
+        "point": 0.6819,
+        "lo": 0.6698,
+        "hi": 0.6945,
+        "n_boot": 2000,
+        "n_pos": 2007,
+        "n_neg": 44987
+      },
+      "pr_auc": 0.1496,
+      "brier": 0.1565,
+      "stratified": {
+        "A": {
+          "point": 0.686,
+          "lo": 0.6721,
+          "hi": 0.6997,
+          "n_boot": 2000,
+          "n_pos": 1788,
+          "n_neg": 40035
+        },
+        "B": {
+          "point": 0.6424,
+          "lo": 0.6004,
+          "hi": 0.6845,
+          "n_boot": 2000,
+          "n_pos": 151,
+          "n_neg": 3999
+        },
+        "C": {
+          "point": 0.6926,
+          "lo": 0.6284,
+          "hi": 0.7544,
+          "n_boot": 2000,
+          "n_pos": 68,
+          "n_neg": 953
+        }
+      },
+      "lr_auc": 0.6748,
+      "shap_top8": [
+        "ici_ipilimumab",
+        "n_ae",
+        "n_drugs",
+        "ind_cancer",
+        "age_years",
+        "year",
+        "gc_dexamethasone",
+        "age_missing"
+      ],
+      "shap_meanabs": {
+        "ici_ipilimumab": 0.3767,
+        "n_ae": 0.2937,
+        "n_drugs": 0.1733,
+        "ind_cancer": 0.1358,
+        "age_years": 0.1338,
+        "year": 0.065,
+        "gc_dexamethasone": 0.0548,
+        "age_missing": 0.043
+      }
+    },
+    "ir_pneumonitis": {
+      "family": "irae",
+      "n_positive": 2656,
+      "prevalence": 0.0284,
+      "test_pos": 1171,
+      "test_prevalence": 0.0249,
+      "roc_auc": {
+        "point": 0.6547,
+        "lo": 0.637,
+        "hi": 0.6723,
+        "n_boot": 2000,
+        "n_pos": 1171,
+        "n_neg": 45823
+      },
+      "pr_auc": 0.1119,
+      "brier": 0.1739,
+      "stratified": {
+        "A": {
+          "point": 0.6625,
+          "lo": 0.6437,
+          "hi": 0.6805,
+          "n_boot": 2000,
+          "n_pos": 1027,
+          "n_neg": 40796
+        },
+        "B": {
+          "point": 0.5828,
+          "lo": 0.5331,
+          "hi": 0.6337,
+          "n_boot": 2000,
+          "n_pos": 128,
+          "n_neg": 4022
+        },
+        "C": {
+          "point": 0.6728,
+          "lo": 0.5076,
+          "hi": 0.8271,
+          "n_boot": 2000,
+          "n_pos": 16,
+          "n_neg": 1005
+        }
+      },
+      "lr_auc": 0.6451,
+      "shap_top8": [
+        "n_ae",
+        "age_years",
+        "year",
+        "n_drugs",
+        "ici_ipilimumab",
+        "sex_female",
+        "ici_avelumab",
+        "ici_atezolizumab"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.3011,
+        "age_years": 0.1821,
+        "year": 0.1756,
+        "n_drugs": 0.1505,
+        "ici_ipilimumab": 0.0601,
+        "sex_female": 0.0532,
+        "ici_avelumab": 0.0415,
+        "ici_atezolizumab": 0.0362
+      }
+    },
+    "ir_hepatitis": {
+      "family": "irae",
+      "n_positive": 2514,
+      "prevalence": 0.0269,
+      "test_pos": 1346,
+      "test_prevalence": 0.0286,
+      "roc_auc": {
+        "point": 0.6626,
+        "lo": 0.6462,
+        "hi": 0.6782,
+        "n_boot": 2000,
+        "n_pos": 1346,
+        "n_neg": 45648
+      },
+      "pr_auc": 0.0985,
+      "brier": 0.1635,
+      "stratified": {
+        "A": {
+          "point": 0.6763,
+          "lo": 0.6589,
+          "hi": 0.6924,
+          "n_boot": 2000,
+          "n_pos": 1177,
+          "n_neg": 40646
+        },
+        "B": {
+          "point": 0.6495,
+          "lo": 0.5971,
+          "hi": 0.7026,
+          "n_boot": 2000,
+          "n_pos": 117,
+          "n_neg": 4033
+        },
+        "C": {
+          "point": 0.5122,
+          "lo": 0.4203,
+          "hi": 0.5997,
+          "n_boot": 2000,
+          "n_pos": 52,
+          "n_neg": 969
+        }
+      },
+      "lr_auc": 0.6441,
+      "shap_top8": [
+        "n_ae",
+        "n_drugs",
+        "age_years",
+        "ici_ipilimumab",
+        "ind_cancer",
+        "year",
+        "ici_nivolumab",
+        "sex_male"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.4038,
+        "n_drugs": 0.2894,
+        "age_years": 0.2367,
+        "ici_ipilimumab": 0.2142,
+        "ind_cancer": 0.133,
+        "year": 0.0982,
+        "ici_nivolumab": 0.064,
+        "sex_male": 0.0637
+      }
+    },
+    "ir_thyroiditis": {
+      "family": "irae",
+      "n_positive": 4191,
+      "prevalence": 0.0448,
+      "test_pos": 2577,
+      "test_prevalence": 0.0548,
+      "roc_auc": {
+        "point": 0.7537,
+        "lo": 0.7439,
+        "hi": 0.7633,
+        "n_boot": 2000,
+        "n_pos": 2577,
+        "n_neg": 44417
+      },
+      "pr_auc": 0.1923,
+      "brier": 0.2045,
+      "stratified": {
+        "A": {
+          "point": 0.7544,
+          "lo": 0.7448,
+          "hi": 0.764,
+          "n_boot": 2000,
+          "n_pos": 2382,
+          "n_neg": 39441
+        },
+        "B": {
+          "point": 0.7254,
+          "lo": 0.6883,
+          "hi": 0.7645,
+          "n_boot": 2000,
+          "n_pos": 174,
+          "n_neg": 3976
+        },
+        "C": {
+          "point": 0.7741,
+          "lo": 0.6755,
+          "hi": 0.8547,
+          "n_boot": 2000,
+          "n_pos": 21,
+          "n_neg": 1000
+        }
+      },
+      "lr_auc": 0.745,
+      "shap_top8": [
+        "n_ae",
+        "ici_atezolizumab",
+        "n_drugs",
+        "sex_male",
+        "age_years",
+        "ind_cancer",
+        "age_missing",
+        "year"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.9521,
+        "ici_atezolizumab": 0.2181,
+        "n_drugs": 0.1972,
+        "sex_male": 0.1965,
+        "age_years": 0.15,
+        "ind_cancer": 0.1144,
+        "age_missing": 0.098,
+        "year": 0.0846
+      }
+    },
+    "infection": {
+      "family": "toxicity",
+      "n_positive": 5568,
+      "prevalence": 0.0596,
+      "test_pos": 2393,
+      "test_prevalence": 0.0509,
+      "roc_auc": {
+        "point": 0.7378,
+        "lo": 0.7281,
+        "hi": 0.7478,
+        "n_boot": 2000,
+        "n_pos": 2393,
+        "n_neg": 44601
+      },
+      "pr_auc": 0.1502,
+      "brier": 0.1714,
+      "stratified": {
+        "A": {
+          "point": 0.741,
+          "lo": 0.73,
+          "hi": 0.7517,
+          "n_boot": 2000,
+          "n_pos": 1890,
+          "n_neg": 39933
+        },
+        "B": {
+          "point": 0.6888,
+          "lo": 0.6601,
+          "hi": 0.7178,
+          "n_boot": 2000,
+          "n_pos": 364,
+          "n_neg": 3786
+        },
+        "C": {
+          "point": 0.6975,
+          "lo": 0.6482,
+          "hi": 0.7474,
+          "n_boot": 2000,
+          "n_pos": 139,
+          "n_neg": 882
+        }
+      },
+      "lr_auc": 0.7408,
+      "shap_top8": [
+        "n_ae",
+        "n_drugs",
+        "ici_pembrolizumab",
+        "age_years",
+        "year",
+        "ici_ipilimumab",
+        "ici_nivolumab",
+        "sex_female"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.5976,
+        "n_drugs": 0.3107,
+        "ici_pembrolizumab": 0.1861,
+        "age_years": 0.1471,
+        "year": 0.0837,
+        "ici_ipilimumab": 0.0492,
+        "ici_nivolumab": 0.0373,
+        "sex_female": 0.0357
+      }
+    },
+    "hyperglycemia": {
+      "family": "toxicity",
+      "n_positive": 1908,
+      "prevalence": 0.0204,
+      "test_pos": 931,
+      "test_prevalence": 0.0198,
+      "roc_auc": {
+        "point": 0.6478,
+        "lo": 0.6282,
+        "hi": 0.6661,
+        "n_boot": 2000,
+        "n_pos": 931,
+        "n_neg": 46063
+      },
+      "pr_auc": 0.0586,
+      "brier": 0.1521,
+      "stratified": {
+        "A": {
+          "point": 0.6481,
+          "lo": 0.627,
+          "hi": 0.6677,
+          "n_boot": 2000,
+          "n_pos": 823,
+          "n_neg": 41000
+        },
+        "B": {
+          "point": 0.616,
+          "lo": 0.5591,
+          "hi": 0.6736,
+          "n_boot": 2000,
+          "n_pos": 92,
+          "n_neg": 4058
+        },
+        "C": {
+          "point": 0.8747,
+          "lo": 0.7767,
+          "hi": 0.956,
+          "n_boot": 2000,
+          "n_pos": 16,
+          "n_neg": 1005
+        }
+      },
+      "lr_auc": 0.6623,
+      "shap_top8": [
+        "n_ae",
+        "age_years",
+        "ici_nivolumab",
+        "n_drugs",
+        "ici_ipilimumab",
+        "ind_cancer",
+        "age_missing",
+        "gc_dexamethasone"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.4272,
+        "age_years": 0.2151,
+        "ici_nivolumab": 0.2148,
+        "n_drugs": 0.1349,
+        "ici_ipilimumab": 0.1301,
+        "ind_cancer": 0.0939,
+        "age_missing": 0.0833,
+        "gc_dexamethasone": 0.0798
+      }
+    },
+    "adrenal_insufficiency": {
+      "family": "toxicity",
+      "n_positive": 1589,
+      "prevalence": 0.017,
+      "test_pos": 948,
+      "test_prevalence": 0.0202,
+      "roc_auc": {
+        "point": 0.6579,
+        "lo": 0.6408,
+        "hi": 0.676,
+        "n_boot": 2000,
+        "n_pos": 948,
+        "n_neg": 46046
+      },
+      "pr_auc": 0.0558,
+      "brier": 0.1589,
+      "stratified": {
+        "A": {
+          "point": 0.6532,
+          "lo": 0.6345,
+          "hi": 0.6714,
+          "n_boot": 2000,
+          "n_pos": 867,
+          "n_neg": 40956
+        },
+        "B": {
+          "point": 0.6132,
+          "lo": 0.5423,
+          "hi": 0.6841,
+          "n_boot": 2000,
+          "n_pos": 66,
+          "n_neg": 4084
+        },
+        "C": {
+          "point": 0.8705,
+          "lo": 0.7525,
+          "hi": 0.9834,
+          "n_boot": 2000,
+          "n_pos": 15,
+          "n_neg": 1006
+        }
+      },
+      "lr_auc": 0.6774,
+      "shap_top8": [
+        "n_ae",
+        "age_years",
+        "n_drugs",
+        "ind_cancer",
+        "ici_ipilimumab",
+        "year",
+        "ici_durvalumab",
+        "age_missing"
+      ],
+      "shap_meanabs": {
+        "n_ae": 0.4589,
+        "age_years": 0.2946,
+        "n_drugs": 0.2226,
+        "ind_cancer": 0.183,
+        "ici_ipilimumab": 0.1757,
+        "year": 0.1574,
+        "ici_durvalumab": 0.1509,
+        "age_missing": 0.1338
+      }
+    },
+    "death": {
+      "family": "reference",
+      "n_positive": 6877,
+      "prevalence": 0.0736,
+      "test_pos": 3438,
+      "test_prevalence": 0.0732,
+      "roc_auc": {
+        "point": 0.6619,
+        "lo": 0.6526,
+        "hi": 0.6719,
+        "n_boot": 2000,
+        "n_pos": 3438,
+        "n_neg": 43556
+      },
+      "pr_auc": 0.1239,
+      "brier": 0.1842,
+      "stratified": {
+        "A": {
+          "point": 0.651,
+          "lo": 0.6416,
+          "hi": 0.6606,
+          "n_boot": 2000,
+          "n_pos": 3212,
+          "n_neg": 38611
+        },
+        "B": {
+          "point": 0.6916,
+          "lo": 0.6497,
+          "hi": 0.7307,
+          "n_boot": 2000,
+          "n_pos": 188,
+          "n_neg": 3962
+        },
+        "C": {
+          "point": 0.648,
+          "lo": 0.5407,
+          "hi": 0.7501,
+          "n_boot": 2000,
+          "n_pos": 38,
+          "n_neg": 983
+        }
+      },
+      "lr_auc": 0.5713,
+      "shap_top8": [
+        "n_drugs",
+        "n_ae",
+        "ici_nivolumab",
+        "age_missing",
+        "ind_cancer",
+        "age_years",
+        "year",
+        "sex_female"
+      ],
+      "shap_meanabs": {
+        "n_drugs": 0.4326,
+        "n_ae": 0.2028,
+        "ici_nivolumab": 0.1561,
+        "age_missing": 0.114,
+        "ind_cancer": 0.0948,
+        "age_years": 0.0912,
+        "year": 0.0834,
+        "sex_female": 0.0833
+      }
+    }
+  },
+  "sensitivity": {
+    "S1_primary_suspect_ICI": {
+      "n": 84775,
+      "train_n": 43676,
+      "test_n": 41099,
+      "test_pos": 1645,
+      "roc_auc": {
+        "point": 0.6847,
+        "lo": 0.6712,
+        "hi": 0.699,
+        "n_boot": 1000,
+        "n_pos": 1645,
+        "n_neg": 39454
+      }
+    },
+    "S2_exclude_top5pct_AE": {
+      "n": 89088,
+      "train_n": 44437,
+      "test_n": 44651,
+      "test_pos": 2067,
+      "roc_auc": {
+        "point": 0.7159,
+        "lo": 0.7045,
+        "hi": 0.7275,
+        "n_boot": 1000,
+        "n_pos": 2067,
+        "n_neg": 42584
+      }
+    },
+    "S3_random_split": {
+      "n": 93494,
+      "train_n": 46278,
+      "test_n": 47216,
+      "test_pos": 1625,
+      "roc_auc": {
+        "point": 0.8129,
+        "lo": 0.8014,
+        "hi": 0.8244,
+        "n_boot": 1000,
+        "n_pos": 1625,
+        "n_neg": 45591
+      }
+    },
+    "S4_drop_complexity_features": {
+      "n": 93494,
+      "train_n": 46500,
+      "test_n": 46994,
+      "test_pos": 2178,
+      "roc_auc": {
+        "point": 0.6442,
+        "lo": 0.6304,
+        "hi": 0.6583,
+        "n_boot": 1000,
+        "n_pos": 2178,
+        "n_neg": 44816
+      }
+    },
+    "S5_undeduplicated_full": {
+      "status": "requires rebuild on full 98,012 extract (case-level source is deduplicated v7)",
+      "note": "Full-cohort sensitivity was computed in the earlier disproportionality analysis (N=98,012, directionally concordant); for this frozen ML analysis the extract is dedicated to the deduplicated 93,494 snapshot."
+    }
+  },
+  "h1": {
+    "auc_A": 0.6536,
+    "auc_B": 0.7466,
+    "delta": 0.093,
+    "lo": 0.0676,
+    "hi": 0.1175,
+    "P_delta_ge_0_05": 0.9995,
+    "n_A_pos": 1437,
+    "n_B_pos": 474,
+    "verdict": "SUPPORTED (CI lower bound > 0); >=0.05 magnitude supported"
+  },
+  "endpoint_definitions": "exact MedDRA v17.0 Preferred Term names (reactionmeddrapt); see exact_endpoint_results.json",
+  "matching": "exact MedDRA Preferred Term name equality (case-insensitive, trimmed); no substring matching"
+}

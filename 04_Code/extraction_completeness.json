@@ -1,0 +1,24 @@
+{
+  "check_date": "2026-12-20",
+  "n_months": 93,
+  "total_api": 98012,
+  "total_extracted": 98012,
+  "months_below_99pct": [],
+  "query_failures": [],
+  "source": "extraction_audit.json (per-month openFDA totals reconciled during extraction)",
+  "saved_schema_keys": [
+    "id",
+    "v",
+    "dup",
+    "rdup",
+    "date",
+    "sex",
+    "drugs",
+    "ae",
+    "age_raw",
+    "age_unit",
+    "age_years"
+  ],
+  "caseid_field_present": false,
+  "identifier_note": "openFDA drug/event API exposes safetyreportid and reportduplicate.duplicatenumb but no independent caseid field; slim() stored safetyreportid as id, duplicate flags, and age fields (patientonsetage / patientonsetageunit normalised to age_years)."
+}

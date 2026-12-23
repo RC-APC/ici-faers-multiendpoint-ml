@@ -1,0 +1,19 @@
+{
+  "note": "Report-identifier (safetyreportid) audit. openFDA exposes no patient-level case identifier.",
+  "raw_records": 98012,
+  "raw_unique_reportids": 98012,
+  "raw_reportids_with_multiple_records": 0,
+  "duplicatenumb_groups": 42890,
+  "records_with_duplicatenumb": 47408,
+  "records_without_duplicatenumb": 50604,
+  "duplicatenumb_groups_with_multiple_reportids": 2679,
+  "dedup_kept_reports": 93494,
+  "dedup_unique_reportids": 93494,
+  "dedup_reportids_appearing_twice": 0,
+  "reportids_spanning_train_test_after_dedup": 0,
+  "duplicatenumb_groups_spanning_train_test_raw": 136,
+  "train_n_dedup": 46500,
+  "test_n_dedup": 46994,
+  "primary_dedup_test_auc": 0.7197,
+  "primary_dedup_test_n": 46994
+}

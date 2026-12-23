@@ -1,0 +1,29 @@
+{
+  "S5_row_level_split": {
+    "point": 0.7254,
+    "lo": 0.7148,
+    "hi": 0.7359,
+    "n_boot": 2000,
+    "n_pos": 2488,
+    "n_neg": 47958
+  },
+  "S5_group_aware_split": {
+    "point": 0.7168,
+    "lo": 0.7059,
+    "hi": 0.7274,
+    "n_boot": 2000,
+    "n_pos": 2458,
+    "n_neg": 47766
+  },
+  "group_rule": "train: all reports <=2022; test: all reports >=2023; straddling groups excluded",
+  "group_train_n": 47285,
+  "group_test_n": 50224,
+  "group_train_pos": 1175,
+  "group_test_pos": 2458,
+  "n_groups_total": 93494,
+  "n_groups_excluded_straddling": 136,
+  "n_records_excluded_straddling": 503,
+  "shared_dupnum_after_group_split": 0,
+  "n_undeduplicated": 98012,
+  "note": "S5b is a strict temporal duplicate-number-grouped sensitivity analysis on the undeduplicated 98,012-report extract: a group enters train only if all its reports are dated <=2022 and test only if all are >=2023; groups spanning the boundary are excluded."
+}

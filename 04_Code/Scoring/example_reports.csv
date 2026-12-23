@@ -1,0 +1,4 @@
+﻿id,sex,age,year,drugs,indications,aes
+example_A_male_2024,1,64,2024,"nivolumab,pembrolizumab","melanoma","colitis,drug ineffective"
+example_B_gc_supportive,2,58,2024,"pembrolizumab,dexamethasone","non-small cell lung carcinoma","pneumonitis"
+example_C_chronic_gc,1,71,2025,"nivolumab,prednisone,mycophenolate","rheumatoid arthritis,renal cell carcinoma","infection,drug ineffective"

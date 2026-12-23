@@ -1,0 +1,869 @@
+{
+  "analysis": "paired bootstrap endpoint-to-endpoint ROC-AUC comparisons with Holm-Bonferroni control",
+  "matching": "exact MedDRA Preferred Term names (v17.0), no substring matching",
+  "test_n": 46994,
+  "B": 2000,
+  "seed": 42,
+  "resampling": "paired nonparametric bootstrap of test reports (common index draw across all 11 endpoints, preserving joint label/score dependence)",
+  "p_value": "two-sided, centred on the bootstrap mean of Delta AUC under H0: Delta = 0; (1 + #{|Delta* - mean| >= |Delta_obs|}) / (B + 1)",
+  "families": {
+    "all_55_pairwise": {
+      "m": 55,
+      "n_significant_holm_0.05": 33
+    },
+    "vs_primary_10": {
+      "m": 10,
+      "n_significant_holm_0.05": 9
+    }
+  },
+  "endpoint_auc": {
+    "drug_ineffective": 0.7203,
+    "disease_progression": 0.6956,
+    "neoplasm_progression": 0.7285,
+    "ir_colitis": 0.6819,
+    "ir_pneumonitis": 0.6547,
+    "ir_hepatitis": 0.6626,
+    "ir_thyroiditis": 0.7537,
+    "infection": 0.7378,
+    "hyperglycemia": 0.6478,
+    "adrenal_insufficiency": 0.6579,
+    "death": 0.6619
+  },
+  "pairs": [
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "disease_progression",
+      "auc_i": 0.7203,
+      "auc_j": 0.6956,
+      "delta_obs": 0.0248,
+      "boot_mean": 0.0246,
+      "ci95": [
+        0.0087,
+        0.0407
+      ],
+      "p_two_sided_raw": 0.002499,
+      "p_holm_all55": 0.054978,
+      "holm_rank": 34,
+      "p_holm_vs_primary10": 0.007497
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "neoplasm_progression",
+      "auc_i": 0.7203,
+      "auc_j": 0.7285,
+      "delta_obs": -0.0081,
+      "boot_mean": -0.0081,
+      "ci95": [
+        -0.0229,
+        0.0067
+      ],
+      "p_two_sided_raw": 0.276862,
+      "p_holm_all55": 1.0,
+      "holm_rank": 47,
+      "p_holm_vs_primary10": 0.276862
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "ir_colitis",
+      "auc_i": 0.7203,
+      "auc_j": 0.6819,
+      "delta_obs": 0.0384,
+      "boot_mean": 0.0383,
+      "ci95": [
+        0.0221,
+        0.0547
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 1,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "ir_pneumonitis",
+      "auc_i": 0.7203,
+      "auc_j": 0.6547,
+      "delta_obs": 0.0656,
+      "boot_mean": 0.0655,
+      "ci95": [
+        0.0455,
+        0.0852
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 2,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "ir_hepatitis",
+      "auc_i": 0.7203,
+      "auc_j": 0.6626,
+      "delta_obs": 0.0578,
+      "boot_mean": 0.0577,
+      "ci95": [
+        0.0382,
+        0.0776
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 3,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "ir_thyroiditis",
+      "auc_i": 0.7203,
+      "auc_j": 0.7537,
+      "delta_obs": -0.0333,
+      "boot_mean": -0.0335,
+      "ci95": [
+        -0.0475,
+        -0.0192
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 4,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "infection",
+      "auc_i": 0.7203,
+      "auc_j": 0.7378,
+      "delta_obs": -0.0174,
+      "boot_mean": -0.0175,
+      "ci95": [
+        -0.0323,
+        -0.0026
+      ],
+      "p_two_sided_raw": 0.02049,
+      "p_holm_all55": 0.32784,
+      "holm_rank": 40,
+      "p_holm_vs_primary10": 0.04098
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.7203,
+      "auc_j": 0.6478,
+      "delta_obs": 0.0726,
+      "boot_mean": 0.0723,
+      "ci95": [
+        0.0511,
+        0.0952
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 5,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.7203,
+      "auc_j": 0.6579,
+      "delta_obs": 0.0624,
+      "boot_mean": 0.0625,
+      "ci95": [
+        0.0415,
+        0.0835
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 6,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "drug_ineffective",
+      "endpoint_j": "death",
+      "auc_i": 0.7203,
+      "auc_j": 0.6619,
+      "delta_obs": 0.0584,
+      "boot_mean": 0.0583,
+      "ci95": [
+        0.0439,
+        0.073
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 7,
+      "p_holm_vs_primary10": 0.005
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "neoplasm_progression",
+      "auc_i": 0.6956,
+      "auc_j": 0.7285,
+      "delta_obs": -0.0329,
+      "boot_mean": -0.0327,
+      "ci95": [
+        -0.0478,
+        -0.0169
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 8
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "ir_colitis",
+      "auc_i": 0.6956,
+      "auc_j": 0.6819,
+      "delta_obs": 0.0136,
+      "boot_mean": 0.0137,
+      "ci95": [
+        -0.0034,
+        0.0317
+      ],
+      "p_two_sided_raw": 0.126437,
+      "p_holm_all55": 1.0,
+      "holm_rank": 43
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "ir_pneumonitis",
+      "auc_i": 0.6956,
+      "auc_j": 0.6547,
+      "delta_obs": 0.0408,
+      "boot_mean": 0.0409,
+      "ci95": [
+        0.0209,
+        0.0615
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 9
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "ir_hepatitis",
+      "auc_i": 0.6956,
+      "auc_j": 0.6626,
+      "delta_obs": 0.033,
+      "boot_mean": 0.0331,
+      "ci95": [
+        0.0129,
+        0.0539
+      ],
+      "p_two_sided_raw": 0.002499,
+      "p_holm_all55": 0.054978,
+      "holm_rank": 35
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "ir_thyroiditis",
+      "auc_i": 0.6956,
+      "auc_j": 0.7537,
+      "delta_obs": -0.0581,
+      "boot_mean": -0.0581,
+      "ci95": [
+        -0.0735,
+        -0.0425
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 10
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "infection",
+      "auc_i": 0.6956,
+      "auc_j": 0.7378,
+      "delta_obs": -0.0422,
+      "boot_mean": -0.0421,
+      "ci95": [
+        -0.0578,
+        -0.0269
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 11
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.6956,
+      "auc_j": 0.6478,
+      "delta_obs": 0.0478,
+      "boot_mean": 0.0477,
+      "ci95": [
+        0.0254,
+        0.0709
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 12
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.6956,
+      "auc_j": 0.6579,
+      "delta_obs": 0.0376,
+      "boot_mean": 0.0379,
+      "ci95": [
+        0.0152,
+        0.0607
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 13
+    },
+    {
+      "endpoint_i": "disease_progression",
+      "endpoint_j": "death",
+      "auc_i": 0.6956,
+      "auc_j": 0.6619,
+      "delta_obs": 0.0336,
+      "boot_mean": 0.0337,
+      "ci95": [
+        0.0184,
+        0.0484
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 14
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "ir_colitis",
+      "auc_i": 0.7285,
+      "auc_j": 0.6819,
+      "delta_obs": 0.0465,
+      "boot_mean": 0.0464,
+      "ci95": [
+        0.0311,
+        0.0616
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 15
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "ir_pneumonitis",
+      "auc_i": 0.7285,
+      "auc_j": 0.6547,
+      "delta_obs": 0.0737,
+      "boot_mean": 0.0736,
+      "ci95": [
+        0.0542,
+        0.093
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 16
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "ir_hepatitis",
+      "auc_i": 0.7285,
+      "auc_j": 0.6626,
+      "delta_obs": 0.0659,
+      "boot_mean": 0.0657,
+      "ci95": [
+        0.0468,
+        0.0849
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 17
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "ir_thyroiditis",
+      "auc_i": 0.7285,
+      "auc_j": 0.7537,
+      "delta_obs": -0.0252,
+      "boot_mean": -0.0255,
+      "ci95": [
+        -0.0386,
+        -0.0125
+      ],
+      "p_two_sided_raw": 0.001499,
+      "p_holm_all55": 0.034477,
+      "holm_rank": 33
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "infection",
+      "auc_i": 0.7285,
+      "auc_j": 0.7378,
+      "delta_obs": -0.0093,
+      "boot_mean": -0.0094,
+      "ci95": [
+        -0.0235,
+        0.0037
+      ],
+      "p_two_sided_raw": 0.178411,
+      "p_holm_all55": 1.0,
+      "holm_rank": 44
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.7285,
+      "auc_j": 0.6478,
+      "delta_obs": 0.0807,
+      "boot_mean": 0.0804,
+      "ci95": [
+        0.0593,
+        0.1014
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 18
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.7285,
+      "auc_j": 0.6579,
+      "delta_obs": 0.0705,
+      "boot_mean": 0.0706,
+      "ci95": [
+        0.0498,
+        0.0913
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 19
+    },
+    {
+      "endpoint_i": "neoplasm_progression",
+      "endpoint_j": "death",
+      "auc_i": 0.7285,
+      "auc_j": 0.6619,
+      "delta_obs": 0.0665,
+      "boot_mean": 0.0664,
+      "ci95": [
+        0.0533,
+        0.0797
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 20
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "ir_pneumonitis",
+      "auc_i": 0.6819,
+      "auc_j": 0.6547,
+      "delta_obs": 0.0272,
+      "boot_mean": 0.0272,
+      "ci95": [
+        0.0072,
+        0.0473
+      ],
+      "p_two_sided_raw": 0.009495,
+      "p_holm_all55": 0.170924,
+      "holm_rank": 38
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "ir_hepatitis",
+      "auc_i": 0.6819,
+      "auc_j": 0.6626,
+      "delta_obs": 0.0194,
+      "boot_mean": 0.0193,
+      "ci95": [
+        -0.0005,
+        0.0383
+      ],
+      "p_two_sided_raw": 0.050975,
+      "p_holm_all55": 0.71365,
+      "holm_rank": 42
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "ir_thyroiditis",
+      "auc_i": 0.6819,
+      "auc_j": 0.7537,
+      "delta_obs": -0.0717,
+      "boot_mean": -0.0719,
+      "ci95": [
+        -0.0873,
+        -0.057
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 21
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "infection",
+      "auc_i": 0.6819,
+      "auc_j": 0.7378,
+      "delta_obs": -0.0558,
+      "boot_mean": -0.0558,
+      "ci95": [
+        -0.0722,
+        -0.041
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 22
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.6819,
+      "auc_j": 0.6478,
+      "delta_obs": 0.0342,
+      "boot_mean": 0.034,
+      "ci95": [
+        0.0106,
+        0.0562
+      ],
+      "p_two_sided_raw": 0.003998,
+      "p_holm_all55": 0.07996,
+      "holm_rank": 36
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.6819,
+      "auc_j": 0.6579,
+      "delta_obs": 0.024,
+      "boot_mean": 0.0242,
+      "ci95": [
+        0.0026,
+        0.0455
+      ],
+      "p_two_sided_raw": 0.028986,
+      "p_holm_all55": 0.43479,
+      "holm_rank": 41
+    },
+    {
+      "endpoint_i": "ir_colitis",
+      "endpoint_j": "death",
+      "auc_i": 0.6819,
+      "auc_j": 0.6619,
+      "delta_obs": 0.02,
+      "boot_mean": 0.02,
+      "ci95": [
+        0.0046,
+        0.0354
+      ],
+      "p_two_sided_raw": 0.008996,
+      "p_holm_all55": 0.170924,
+      "holm_rank": 37
+    },
+    {
+      "endpoint_i": "ir_pneumonitis",
+      "endpoint_j": "ir_hepatitis",
+      "auc_i": 0.6547,
+      "auc_j": 0.6626,
+      "delta_obs": -0.0078,
+      "boot_mean": -0.0079,
+      "ci95": [
+        -0.0304,
+        0.0143
+      ],
+      "p_two_sided_raw": 0.514243,
+      "p_holm_all55": 1.0,
+      "holm_rank": 50
+    },
+    {
+      "endpoint_i": "ir_pneumonitis",
+      "endpoint_j": "ir_thyroiditis",
+      "auc_i": 0.6547,
+      "auc_j": 0.7537,
+      "delta_obs": -0.0989,
+      "boot_mean": -0.0991,
+      "ci95": [
+        -0.1181,
+        -0.0807
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 23
+    },
+    {
+      "endpoint_i": "ir_pneumonitis",
+      "endpoint_j": "infection",
+      "auc_i": 0.6547,
+      "auc_j": 0.7378,
+      "delta_obs": -0.083,
+      "boot_mean": -0.083,
+      "ci95": [
+        -0.1027,
+        -0.063
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 24
+    },
+    {
+      "endpoint_i": "ir_pneumonitis",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.6547,
+      "auc_j": 0.6478,
+      "delta_obs": 0.007,
+      "boot_mean": 0.0068,
+      "ci95": [
+        -0.0189,
+        0.0332
+      ],
+      "p_two_sided_raw": 0.587206,
+      "p_holm_all55": 1.0,
+      "holm_rank": 51
+    },
+    {
+      "endpoint_i": "ir_pneumonitis",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.6547,
+      "auc_j": 0.6579,
+      "delta_obs": -0.0032,
+      "boot_mean": -0.003,
+      "ci95": [
+        -0.0281,
+        0.0208
+      ],
+      "p_two_sided_raw": 0.802599,
+      "p_holm_all55": 1.0,
+      "holm_rank": 54
+    },
+    {
+      "endpoint_i": "ir_pneumonitis",
+      "endpoint_j": "death",
+      "auc_i": 0.6547,
+      "auc_j": 0.6619,
+      "delta_obs": -0.0072,
+      "boot_mean": -0.0072,
+      "ci95": [
+        -0.0266,
+        0.0127
+      ],
+      "p_two_sided_raw": 0.462769,
+      "p_holm_all55": 1.0,
+      "holm_rank": 49
+    },
+    {
+      "endpoint_i": "ir_hepatitis",
+      "endpoint_j": "ir_thyroiditis",
+      "auc_i": 0.6626,
+      "auc_j": 0.7537,
+      "delta_obs": -0.0911,
+      "boot_mean": -0.0912,
+      "ci95": [
+        -0.1086,
+        -0.0726
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 25
+    },
+    {
+      "endpoint_i": "ir_hepatitis",
+      "endpoint_j": "infection",
+      "auc_i": 0.6626,
+      "auc_j": 0.7378,
+      "delta_obs": -0.0752,
+      "boot_mean": -0.0752,
+      "ci95": [
+        -0.0938,
+        -0.0568
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 26
+    },
+    {
+      "endpoint_i": "ir_hepatitis",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.6626,
+      "auc_j": 0.6478,
+      "delta_obs": 0.0148,
+      "boot_mean": 0.0147,
+      "ci95": [
+        -0.0091,
+        0.0388
+      ],
+      "p_two_sided_raw": 0.243878,
+      "p_holm_all55": 1.0,
+      "holm_rank": 46
+    },
+    {
+      "endpoint_i": "ir_hepatitis",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.6626,
+      "auc_j": 0.6579,
+      "delta_obs": 0.0046,
+      "boot_mean": 0.0048,
+      "ci95": [
+        -0.0177,
+        0.0274
+      ],
+      "p_two_sided_raw": 0.703648,
+      "p_holm_all55": 1.0,
+      "holm_rank": 53
+    },
+    {
+      "endpoint_i": "ir_hepatitis",
+      "endpoint_j": "death",
+      "auc_i": 0.6626,
+      "auc_j": 0.6619,
+      "delta_obs": 0.0006,
+      "boot_mean": 0.0006,
+      "ci95": [
+        -0.0169,
+        0.0188
+      ],
+      "p_two_sided_raw": 0.947026,
+      "p_holm_all55": 1.0,
+      "holm_rank": 55
+    },
+    {
+      "endpoint_i": "ir_thyroiditis",
+      "endpoint_j": "infection",
+      "auc_i": 0.7537,
+      "auc_j": 0.7378,
+      "delta_obs": 0.0159,
+      "boot_mean": 0.016,
+      "ci95": [
+        0.0026,
+        0.0294
+      ],
+      "p_two_sided_raw": 0.017991,
+      "p_holm_all55": 0.305847,
+      "holm_rank": 39
+    },
+    {
+      "endpoint_i": "ir_thyroiditis",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.7537,
+      "auc_j": 0.6478,
+      "delta_obs": 0.1059,
+      "boot_mean": 0.1059,
+      "ci95": [
+        0.0852,
+        0.1275
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 27
+    },
+    {
+      "endpoint_i": "ir_thyroiditis",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.7537,
+      "auc_j": 0.6579,
+      "delta_obs": 0.0957,
+      "boot_mean": 0.096,
+      "ci95": [
+        0.0762,
+        0.1158
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 28
+    },
+    {
+      "endpoint_i": "ir_thyroiditis",
+      "endpoint_j": "death",
+      "auc_i": 0.7537,
+      "auc_j": 0.6619,
+      "delta_obs": 0.0917,
+      "boot_mean": 0.0918,
+      "ci95": [
+        0.0789,
+        0.1053
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 29
+    },
+    {
+      "endpoint_i": "infection",
+      "endpoint_j": "hyperglycemia",
+      "auc_i": 0.7378,
+      "auc_j": 0.6478,
+      "delta_obs": 0.09,
+      "boot_mean": 0.0899,
+      "ci95": [
+        0.0692,
+        0.1121
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 30
+    },
+    {
+      "endpoint_i": "infection",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.7378,
+      "auc_j": 0.6579,
+      "delta_obs": 0.0798,
+      "boot_mean": 0.08,
+      "ci95": [
+        0.0601,
+        0.0997
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 31
+    },
+    {
+      "endpoint_i": "infection",
+      "endpoint_j": "death",
+      "auc_i": 0.7378,
+      "auc_j": 0.6619,
+      "delta_obs": 0.0758,
+      "boot_mean": 0.0758,
+      "ci95": [
+        0.0625,
+        0.0891
+      ],
+      "p_two_sided_raw": 0.0005,
+      "p_holm_all55": 0.0275,
+      "holm_rank": 32
+    },
+    {
+      "endpoint_i": "hyperglycemia",
+      "endpoint_j": "adrenal_insufficiency",
+      "auc_i": 0.6478,
+      "auc_j": 0.6579,
+      "delta_obs": -0.0102,
+      "boot_mean": -0.0098,
+      "ci95": [
+        -0.0355,
+        0.0162
+      ],
+      "p_two_sided_raw": 0.446777,
+      "p_holm_all55": 1.0,
+      "holm_rank": 48
+    },
+    {
+      "endpoint_i": "hyperglycemia",
+      "endpoint_j": "death",
+      "auc_i": 0.6478,
+      "auc_j": 0.6619,
+      "delta_obs": -0.0142,
+      "boot_mean": -0.014,
+      "ci95": [
+        -0.0352,
+        0.007
+      ],
+      "p_two_sided_raw": 0.196402,
+      "p_holm_all55": 1.0,
+      "holm_rank": 45
+    },
+    {
+      "endpoint_i": "adrenal_insufficiency",
+      "endpoint_j": "death",
+      "auc_i": 0.6579,
+      "auc_j": 0.6619,
+      "delta_obs": -0.004,
+      "boot_mean": -0.0042,
+      "ci95": [
+        -0.0249,
+        0.0166
+      ],
+      "p_two_sided_raw": 0.695652,
+      "p_holm_all55": 1.0,
+      "holm_rank": 52
+    }
+  ]
+}

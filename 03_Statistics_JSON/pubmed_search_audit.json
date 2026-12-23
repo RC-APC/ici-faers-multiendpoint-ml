@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-22",
+ "source": "PubMed E-utilities (esearch/esummary/efetch) via pubmed.ncbi.nlm.nih.gov",
+ "queries": {
+  "QC1_SAFE_ICI_ML_FAERS": {
+   "hits": 9,
+   "key_pmids": [
+    "40948045",
+    "42290934",
+    "42186096",
+    "36032541"
+   ]
+  },
+  "QC2_GC_ICI_outcomes": {
+   "hits": 20,
+   "key_pmids": [
+    "32390168",
+    "33721705",
+    "41221037"
+   ]
+  },
+  "QC3_ML_FAERS_prediction": {
+   "hits": 0
+  },
+  "QC4_reporting_bias_ML": {
+   "hits": 49,
+   "key_pmids": [
+    "33628176",
+    "37435796"
+   ]
+  },
+  "QC5_ICI_time_to_report": {
+   "hits": 6
+  },
+  "M1_ML_FAERS_ICI": {
+   "hits": 8,
+   "key_pmids": [
+    "40948045",
+    "42186096",
+    "42226138"
+   ]
+  },
+  "M2_GC_irAE_FAERS": {
+   "hits": 4
+  },
+  "M3_drug_ineffective_ML": {
+   "hits": 1
+  },
+  "M4_ici_time_to_onset": {
+   "hits": 28
+  },
+  "M5_FAERS_ML_limitation": {
+   "hits": 20,
+   "key_pmids": [
+    "42621237"
+   ]
+  }
+ },
+ "existing_reference_verification": {
+  "dois_checked": 25,
+  "pubmed_confirmed": 24,
+  "pubmed_unindexed_but_crossref_registered": 1,
+  "mismatches": 0
+ },
+ "new_references_added": [
+  31,
+  32
+ ],
+ "manuscript_changes": [
+  "Introduction: explicit framework-extension framing (no first-in-field claim)",
+  "Discussion 4.5: added PROBAST systematic review [31] and irAE.AI [32] comparator paragraph",
+  "Reference list: 30 -> 32 consecutive unique numbers",
+  "Trailing note: Online Resources 1-8 -> 1-9",
+  "Online Resource 8: explicit distinction between time-to-report and published time-to-onset"
+ ],
+ "interpretation": "PubMed confirms that report-level ML for ICI safety is an active 2026 area rather than an empty niche; no PubMed study combines an 11-endpoint panel with GC-reporting strata, temporal holdout, calibration, DCA and reporting-complexity ablations. The PROBAST review [31] validates the methodological-quality framing, and irAE.AI [32] shows that FAERS ICI cohort curation is now infrastructure."
+}
