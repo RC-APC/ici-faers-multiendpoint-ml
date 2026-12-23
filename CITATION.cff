@@ -27,6 +27,7 @@ authors:
     orcid: "0009-0006-6397-8593"
     email: "ruixu19911992@163.com"
 license: MIT
+repository-code: "https://github.com/RC-APC/ici-faers-multiendpoint-ml"
 keywords:
   - pharmacovigilance
   - immune checkpoint inhibitors
