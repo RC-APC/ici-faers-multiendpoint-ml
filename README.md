@@ -43,6 +43,7 @@ Analyses use only publicly available FAERS data from the [openFDA drug-event end
 ## Citation
 
 See `CITATION.cff`. A permanent DOI will be minted via Zenodo once a GitHub release is created.
+The v1.0.0 release is permanently archived on Zenodo: https://doi.org/10.5281/zenodo.25555218 (concept DOI: https://doi.org/10.5281/zenodo.25555217). If you use this code, please cite both the associated manuscript and the archived software release; machine-readable citation metadata are provided in `CITATION.cff`.
 
 ## License
 
