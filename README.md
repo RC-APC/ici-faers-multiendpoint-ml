@@ -18,8 +18,8 @@ Large binary artifacts (`*.npz`, `*.pkl`) and the de-identified report-level ext
 ## Quick start
 
 ```bash
-git clone <this-repo>
-cd <this-repo>
+git clone https://github.com/RC-APC/ici-faers-multiendpoint-ml.git
+cd ici-faers-multiendpoint-ml
 export FAERS_ML_DIR="$PWD"          # repository root (optional when running from repo root)
 
 python -m pip install -r requirements.txt
