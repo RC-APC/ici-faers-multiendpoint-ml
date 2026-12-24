@@ -21,9 +21,10 @@ Reproducible analysis code for *Report-level discrimination of multidimensional 
 15. `18_model_family_robustness.py` — model-family and age-imputation comparisons (`model_family_robustness.json`).
 16. `19_reporting_free_model.py` — reporter-controlled-feature-free primary-endpoint variants and paired bootstrap (`reporting_free_model_results.json`).
 17. `20_decision_curve.py` — decision-curve analysis (`dca_results.json`, `dca_curves.npz`).
-18. `21_make_calibration_figures.py`, `22_make_dca_figure.py`, `23_make_main_figures.py`, `24_make_timing_figure.py` — figure generation (300 dpi).
-19. `Scoring/build_score_models.py` — rebuilds the deployable 11-endpoint scorer (`Scoring/endpoint_models.pkl`, `endpoint_models_meta.json`).
-20. `Scoring/score_report.py` — scores a single report with the deployable model bundle; see `Scoring/README_Scoring.md` and `Scoring/example_reports.csv`.
+18. `21_make_calibration_figures.py`, `22_make_dca_figure.py`, `23_make_main_figures.py`, `24_make_timing_figure.py` — figure generation (300 dpi), including the reporting-complexity ablation main figure (Figure 5).
+19. `25_meddra_naming_stability.py` — full-vocabulary MedDRA near-miss PT audit and calendar-year-stratified AUC sensitivity; writes `meddra_naming_stability_and_year_strata.json` (Supplemental Material 10).
+20. `Scoring/build_score_models.py` — rebuilds the deployable 11-endpoint scorer (`Scoring/endpoint_models.pkl`, `endpoint_models_meta.json`).
+21. `Scoring/score_report.py` — scores a single report with the deployable model bundle; see `Scoring/README_Scoring.md` and `Scoring/example_reports.csv`.
 
 ## Environment
 
@@ -36,7 +37,6 @@ Scripts read `FAERS_ML_DIR`, `FAERS_WORK_DIR` and `FAERS_CASES_JSONL` when set; 
 
 ## Reproducibility scope
 
-`frozen_artifacts.npz` stores the primary-endpoint label `y`, the 28-feature matrix, train/test indices, OOF predictions and Platt coefficients. It does not store the other ten endpoint label arrays. The de-identified report-level extract in `07_Analytic_Data/` is supplied, so every result (11 endpoints, SHAP, S1–S7, multiplicity control) is reproducible from the package.
+`frozen_artifacts.npz` stores the primary-endpoint label `y`, the 28-feature matrix, train/test indices, OOF predictions and Platt coefficients. It does not store the other ten endpoint label arrays. Large binary artifacts and the de-identified report-level extract in `07_Analytic_Data/` are not committed to the GitHub repository (see `README.md`); regenerate them with scripts `01`–`04`, after which every result (11 endpoints, SHAP, S1–S7, multiplicity control, naming-stability audit) is reproducible from the package.
 
 Analysis dataset SHA-256: `e4f6c2a115442fc3c76bcacd20351855e3799e0fea06e4fddaa59bccfcb3ed38` (byte-level fingerprint of `07_Analytic_Data/faers_ici_reports.jsonl`).
-- 25_meddra_naming_stability.py — Full-vocabulary MedDRA near-miss PT audit and calendar-year-stratified AUC sensitivity; writes meddra_naming_stability_and_year_strata.json (Supplemental Material 10).
