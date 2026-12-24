@@ -1,6 +1,6 @@
 # Analysis code manifest
 
-Reproducible analysis code for *Report-level discrimination of multidimensional outcomes in immune checkpoint inhibitor pharmacovigilance*. All eleven endpoints are defined by exact MedDRA Preferred-Term (v17.0) dictionaries. All scripts use seed 42 throughout.
+Reproducible analysis code for *Report-level discrimination of multidimensional outcomes in immune checkpoint inhibitor pharmacovigilance*. All eleven endpoints are defined by exact MedDRA Preferred-Term dictionaries (openFDA PT strings). All scripts use seed 42 throughout.
 
 ## Execution order
 
@@ -32,10 +32,11 @@ Reproducible analysis code for *Report-level discrimination of multidimensional 
 
 ## Path configuration
 
-Scripts read `FAERS_ML_DIR` (repository root), `FAERS_WORK_DIR` and `FAERS_CASES_JSONL` when set; otherwise they use repository-relative defaults. Extraction and analysis share the single `FAERS_CASES_JSONL` path. Optional overrides: `FAERS_TIME_WORK_DIR`, `FAERS_IDS_FILE`, `FAERS_DCA_OUT`, `FAERS_FIGURES_DIR`.
+Scripts read `FAERS_ML_DIR`, `FAERS_WORK_DIR` and `FAERS_CASES_JSONL` when set; otherwise they use bundle-relative defaults. Extraction and analysis share the single `FAERS_CASES_JSONL` path.
 
 ## Reproducibility scope
 
-Run `01_extract_faers.py` and `02_extract_time_fields.py` first to generate the de-identified report-level extract (`07_Analytic_Data/`) from the public openFDA drug-event endpoint; `03_build_features_and_calibration.py` then produces the frozen 28-feature matrix, train/test indices, OOF predictions and Platt coefficients. All 11 endpoint labels, SHAP values, S1–S7 sensitivity analyses and multiplicity control are reproducible from these scripts with seed 42. Binary model/artifact files (`.npz`, `.pkl`) are generated locally and are intentionally not committed to Git.
+`frozen_artifacts.npz` stores the primary-endpoint label `y`, the 28-feature matrix, train/test indices, OOF predictions and Platt coefficients. It does not store the other ten endpoint label arrays. The de-identified report-level extract in `07_Analytic_Data/` is supplied, so every result (11 endpoints, SHAP, S1–S7, multiplicity control) is reproducible from the package.
 
-Expected SHA-256 of the generated `07_Analytic_Data/faers_ici_reports.jsonl`: `e4f6c2a115442fc3c76bcacd20351855e3799e0fea06e4fddaa59bccfcb3ed38`.
+Analysis dataset SHA-256: `e4f6c2a115442fc3c76bcacd20351855e3799e0fea06e4fddaa59bccfcb3ed38` (byte-level fingerprint of `07_Analytic_Data/faers_ici_reports.jsonl`).
+- 25_meddra_naming_stability.py — Full-vocabulary MedDRA near-miss PT audit and calendar-year-stratified AUC sensitivity; writes meddra_naming_stability_and_year_strata.json (Supplemental Material 10).

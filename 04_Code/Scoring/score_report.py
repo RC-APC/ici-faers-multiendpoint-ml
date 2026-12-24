@@ -139,7 +139,7 @@ def main():
     print("\n" + "-"*66)
     print("INTERPRETATION: report-level co-reporting probabilities from FAERS, not")
     print("patient-level outcome probabilities or calibrated individual risk.")
-    print("Fixed risk bands use frozen test-set tertiles; see README / Supplemental Material 7.")
+    print("Fixed score groups use frozen test-set tertiles; see README / Supplemental Material 7.")
 
     if args.output:
         keys = list(result_rows[0].keys())

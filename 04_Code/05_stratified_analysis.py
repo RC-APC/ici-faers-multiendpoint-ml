@@ -29,7 +29,7 @@ def risk_contrast(y, p, scheme):
                     "rr_lo": round(float(np.exp(np.log(rr) - 1.96*se)), 3),
                     "rr_hi": round(float(np.exp(np.log(rr) + 1.96*se)), 3)})
     else:
-        out.update({"rr": None, "rr_lo": None, "rr_hi": None, "note": "zero cell; risk ratio not estimable"})
+        out.update({"rr": None, "rr_lo": None, "rr_hi": None, "note": "zero cell; outcome prevalence ratio not estimable"})
     return out
 
 res = {"analysis": "stratified risk analysis (exact MedDRA PT endpoints; supplementary)",
@@ -40,7 +40,7 @@ res = {"analysis": "stratified risk analysis (exact MedDRA PT endpoints; supplem
            "overall": "top tertile vs bottom tertile of model-predicted probability in the temporal test set",
            "stratum_C": "top half vs bottom half (median split) of model-predicted probability within stratum C",
            "strata_AB": "top half vs bottom half (median split) of model-predicted probability within stratum A or B",
-           "interpretation": "observed endpoint prevalence in each predicted-risk band; exploratory risk-phenotype evidence, NOT patient-level calibrated risk"},
+           "interpretation": "observed endpoint prevalence in each predicted-score group; exploratory score-group evidence, NOT patient-level calibrated risk"},
        "endpoints": {}}
 for i, ep in enumerate(ends):
     y = Y[i][te]; p = P[i]; e = ex["endpoints"][ep]
@@ -56,7 +56,7 @@ for i, ep in enumerate(ends):
         m = grp == g
         entry["risk_contrast"][f"stratum_{g}_median"] = risk_contrast(y[m], p[m], "median")
     res["endpoints"][ep] = entry
-    print(ep, "C AUC", entry["stratified_auc"]["C"]["auc"], "C RR", entry["risk_contrast"]["stratum_C_median"]["rr"], flush=True)
+    print(ep, "C AUC", entry["stratified_auc"]["C"]["auc"], "C OPR", entry["risk_contrast"]["stratum_C_median"]["rr"], flush=True)
 with open(BASE + "/03_Statistics_JSON/stratified_risk_results.json", "w", encoding="utf8") as f:
     json.dump(res, f, indent=2, ensure_ascii=False)
 print("SAVED")

@@ -60,11 +60,11 @@ box(94,23,14,18,['HGB + LR','SHAP','bootstrap'])
 box(2,3,25,13,['Primary AUC 0.720','(0.710–0.731)','PR-AUC 0.162'],fc='#eaf2fb')
 box(31,3,25,13,['GC strata B>A','ΔAUC 0.093','(0.068–0.117)'],fc='#eaf2fb')
 box(60,3,25,13,['Platt Brier','0.239 → 0.042','slope 0.724'],fc='#eaf2fb')
-box(89,3,19,13,['Risk bands','C: RR 2–4','exploratory'],fc='#eaf2fb')
+box(89,3,19,13,['Score groups','C: OPR 2–4','exploratory'],fc='#eaf2fb')
 
-ax.text(55,60,'Multi-dimensional outcome prediction during ICI therapy',
+ax.text(55,60,'Multi-dimensional outcome classification during ICI therapy',
         ha='center',va='center',fontsize=15,fontweight='bold',color='#1a1a1a')
-ax.text(55,54.5,'A single frozen feature set predicts eleven outcomes; glucocorticoid-reporting strata show distinct patterns',
+ax.text(55,54.5,'A single frozen feature set classifies eleven outcomes; glucocorticoid-reporting strata show distinct patterns',
         ha='center',va='center',fontsize=10.5,color='#444')
 ax.text(55,46,'Report-level co-reporting probabilities from spontaneous reports — not calibrated patient risk',
         ha='center',va='center',fontsize=10,color='#8a3b3b')

@@ -1,0 +1,1269 @@
+{
+  "analysis": "MedDRA naming-stability audit and calendar-year-stratified sensitivity analysis",
+  "rationale": "openFDA reactionmeddraversionpt tags are reporter-assigned and increase with calendar year (21.1 in 2019 to 29.0 in 2026); calendar-year strata proxy the version strata on the frozen cohort without re-extraction",
+  "n_reports": 93494,
+  "n_unique_pt_strings": 6818,
+  "near_miss_audit": {
+    "similarity_threshold": 0.86,
+    "n_candidates": 23,
+    "candidates": [
+      {
+        "dictionary_pt": "drug ineffective for unapproved indication",
+        "near_miss_pt": "drug effective for unapproved indication",
+        "similarity": 0.976,
+        "endpoints": [
+          "drug_ineffective"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 358
+      },
+      {
+        "dictionary_pt": "type 1 diabetes mellitus",
+        "near_miss_pt": "type 3 diabetes mellitus",
+        "similarity": 0.958,
+        "endpoints": [
+          "hyperglycemia"
+        ],
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "raw_report_count": 8
+      },
+      {
+        "dictionary_pt": "type 2 diabetes mellitus",
+        "near_miss_pt": "type 3 diabetes mellitus",
+        "similarity": 0.958,
+        "endpoints": [
+          "hyperglycemia"
+        ],
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "raw_report_count": 8
+      },
+      {
+        "dictionary_pt": "malignant neoplasm progression",
+        "near_miss_pt": "malignant neoplasm oligoprogression",
+        "similarity": 0.923,
+        "endpoints": [
+          "neoplasm_progression"
+        ],
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 81
+      },
+      {
+        "dictionary_pt": "primary adrenal insufficiency",
+        "near_miss_pt": "tertiary adrenal insufficiency",
+        "similarity": 0.915,
+        "endpoints": [
+          "adrenal_insufficiency"
+        ],
+        "years": [
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 10
+      },
+      {
+        "dictionary_pt": "blood glucose increased",
+        "near_miss_pt": "blood glucose decreased",
+        "similarity": 0.913,
+        "endpoints": [
+          "hyperglycemia"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 27
+      },
+      {
+        "dictionary_pt": "hepatitis",
+        "near_miss_pt": "hepatitis e",
+        "similarity": 0.9,
+        "endpoints": [
+          "ir_hepatitis"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2026
+        ],
+        "raw_report_count": 13
+      },
+      {
+        "dictionary_pt": "hepatitis",
+        "near_miss_pt": "hepatitis c",
+        "similarity": 0.9,
+        "endpoints": [
+          "ir_hepatitis"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 31
+      },
+      {
+        "dictionary_pt": "hepatitis",
+        "near_miss_pt": "hepatitis b",
+        "similarity": 0.9,
+        "endpoints": [
+          "ir_hepatitis"
+        ],
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 32
+      },
+      {
+        "dictionary_pt": "hepatitis",
+        "near_miss_pt": "hepatitis g",
+        "similarity": 0.9,
+        "endpoints": [
+          "ir_hepatitis"
+        ],
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ],
+        "raw_report_count": 7
+      },
+      {
+        "dictionary_pt": "hepatitis",
+        "near_miss_pt": "hepatitis a",
+        "similarity": 0.9,
+        "endpoints": [
+          "ir_hepatitis"
+        ],
+        "years": [
+          2021,
+          2023,
+          2024
+        ],
+        "raw_report_count": 7
+      },
+      {
+        "dictionary_pt": "hepatitis",
+        "near_miss_pt": "hepatitis d",
+        "similarity": 0.9,
+        "endpoints": [
+          "ir_hepatitis"
+        ],
+        "years": [
+          2022,
+          2023
+        ],
+        "raw_report_count": 3
+      },
+      {
+        "dictionary_pt": "respiratory tract infection",
+        "near_miss_pt": "upper respiratory tract infection",
+        "similarity": 0.9,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 133
+      },
+      {
+        "dictionary_pt": "respiratory tract infection",
+        "near_miss_pt": "respiratory tract infection viral",
+        "similarity": 0.9,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 17
+      },
+      {
+        "dictionary_pt": "respiratory tract infection",
+        "near_miss_pt": "lower respiratory tract infection",
+        "similarity": 0.9,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 175
+      },
+      {
+        "dictionary_pt": "urinary tract infection",
+        "near_miss_pt": "genitourinary tract infection",
+        "similarity": 0.885,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2021
+        ],
+        "raw_report_count": 1
+      },
+      {
+        "dictionary_pt": "urinary tract infection",
+        "near_miss_pt": "urinary tract infection viral",
+        "similarity": 0.885,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2022
+        ],
+        "raw_report_count": 1
+      },
+      {
+        "dictionary_pt": "respiratory tract infection",
+        "near_miss_pt": "respiratory tract inflammation",
+        "similarity": 0.877,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019
+        ],
+        "raw_report_count": 1
+      },
+      {
+        "dictionary_pt": "respiratory tract infection",
+        "near_miss_pt": "respiratory tract congestion",
+        "similarity": 0.873,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 19
+      },
+      {
+        "dictionary_pt": "urinary tract infection",
+        "near_miss_pt": "biliary tract infection",
+        "similarity": 0.87,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "raw_report_count": 98
+      },
+      {
+        "dictionary_pt": "urinary tract infection",
+        "near_miss_pt": "urinary tract infection fungal",
+        "similarity": 0.868,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2025,
+          2026
+        ],
+        "raw_report_count": 2
+      },
+      {
+        "dictionary_pt": "fungal infection",
+        "near_miss_pt": "oral fungal infection",
+        "similarity": 0.865,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "raw_report_count": 29
+      },
+      {
+        "dictionary_pt": "fungal infection",
+        "near_miss_pt": "fungal skin infection",
+        "similarity": 0.865,
+        "endpoints": [
+          "infection"
+        ],
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "raw_report_count": 17
+      }
+    ]
+  },
+  "endpoint_prevalence_by_year_pct": {
+    "drug_ineffective": {
+      "2019": {
+        "n": 10999,
+        "pos": 138,
+        "pct": 1.25
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 161,
+        "pct": 1.5
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 376,
+        "pct": 2.98
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 442,
+        "pct": 3.63
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 533,
+        "pct": 4.67
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 661,
+        "pct": 5.92
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 672,
+        "pct": 4.97
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 312,
+        "pct": 2.87
+      }
+    },
+    "disease_progression": {
+      "2019": {
+        "n": 10999,
+        "pos": 117,
+        "pct": 1.06
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 143,
+        "pct": 1.34
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 200,
+        "pct": 1.58
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 352,
+        "pct": 2.89
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 520,
+        "pct": 4.55
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 457,
+        "pct": 4.09
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 396,
+        "pct": 2.93
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 233,
+        "pct": 2.14
+      }
+    },
+    "neoplasm_progression": {
+      "2019": {
+        "n": 10999,
+        "pos": 928,
+        "pct": 8.44
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 682,
+        "pct": 6.37
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 682,
+        "pct": 5.4
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 585,
+        "pct": 4.81
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 549,
+        "pct": 4.81
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 657,
+        "pct": 5.89
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 782,
+        "pct": 5.78
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 624,
+        "pct": 5.74
+      }
+    },
+    "ir_colitis": {
+      "2019": {
+        "n": 10999,
+        "pos": 547,
+        "pct": 4.97
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 525,
+        "pct": 4.9
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 518,
+        "pct": 4.1
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 435,
+        "pct": 3.58
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 451,
+        "pct": 3.95
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 492,
+        "pct": 4.41
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 572,
+        "pct": 4.23
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 492,
+        "pct": 4.52
+      }
+    },
+    "ir_pneumonitis": {
+      "2019": {
+        "n": 10999,
+        "pos": 387,
+        "pct": 3.52
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 401,
+        "pct": 3.74
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 335,
+        "pct": 2.65
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 362,
+        "pct": 2.98
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 264,
+        "pct": 2.31
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 335,
+        "pct": 3.0
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 309,
+        "pct": 2.28
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 263,
+        "pct": 2.42
+      }
+    },
+    "ir_hepatitis": {
+      "2019": {
+        "n": 10999,
+        "pos": 271,
+        "pct": 2.46
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 300,
+        "pct": 2.8
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 344,
+        "pct": 2.72
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 253,
+        "pct": 2.08
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 307,
+        "pct": 2.69
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 336,
+        "pct": 3.01
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 367,
+        "pct": 2.71
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 336,
+        "pct": 3.09
+      }
+    },
+    "ir_thyroiditis": {
+      "2019": {
+        "n": 10999,
+        "pos": 342,
+        "pct": 3.11
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 353,
+        "pct": 3.3
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 461,
+        "pct": 3.65
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 458,
+        "pct": 3.76
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 619,
+        "pct": 5.42
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 693,
+        "pct": 6.21
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 700,
+        "pct": 5.17
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 565,
+        "pct": 5.19
+      }
+    },
+    "infection": {
+      "2019": {
+        "n": 10999,
+        "pos": 863,
+        "pct": 7.85
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 758,
+        "pct": 7.08
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 795,
+        "pct": 6.3
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 759,
+        "pct": 6.24
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 652,
+        "pct": 5.71
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 602,
+        "pct": 5.39
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 619,
+        "pct": 4.57
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 520,
+        "pct": 4.78
+      }
+    },
+    "hyperglycemia": {
+      "2019": {
+        "n": 10999,
+        "pos": 265,
+        "pct": 2.41
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 215,
+        "pct": 2.01
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 258,
+        "pct": 2.04
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 239,
+        "pct": 1.96
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 234,
+        "pct": 2.05
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 230,
+        "pct": 2.06
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 264,
+        "pct": 1.95
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 203,
+        "pct": 1.87
+      }
+    },
+    "adrenal_insufficiency": {
+      "2019": {
+        "n": 10999,
+        "pos": 146,
+        "pct": 1.33
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 119,
+        "pct": 1.11
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 188,
+        "pct": 1.49
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 188,
+        "pct": 1.55
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 199,
+        "pct": 1.74
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 221,
+        "pct": 1.98
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 300,
+        "pct": 2.22
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 228,
+        "pct": 2.1
+      }
+    },
+    "death": {
+      "2019": {
+        "n": 10999,
+        "pos": 699,
+        "pct": 6.36
+      },
+      "2020": {
+        "n": 10709,
+        "pos": 766,
+        "pct": 7.15
+      },
+      "2021": {
+        "n": 12627,
+        "pos": 956,
+        "pct": 7.57
+      },
+      "2022": {
+        "n": 12165,
+        "pos": 1018,
+        "pct": 8.37
+      },
+      "2023": {
+        "n": 11418,
+        "pos": 651,
+        "pct": 5.7
+      },
+      "2024": {
+        "n": 11163,
+        "pos": 626,
+        "pct": 5.61
+      },
+      "2025": {
+        "n": 13533,
+        "pos": 1044,
+        "pct": 7.71
+      },
+      "2026": {
+        "n": 10880,
+        "pos": 1117,
+        "pct": 10.27
+      }
+    }
+  },
+  "auc_by_test_year": {
+    "drug_ineffective": {
+      "2023": {
+        "point": 0.7334,
+        "lo": 0.7103,
+        "hi": 0.754,
+        "n": 11418,
+        "pos": 533
+      },
+      "2024": {
+        "point": 0.7188,
+        "lo": 0.6988,
+        "hi": 0.7388,
+        "n": 11163,
+        "pos": 661
+      },
+      "2025": {
+        "point": 0.7118,
+        "lo": 0.6893,
+        "hi": 0.7311,
+        "n": 13533,
+        "pos": 672
+      },
+      "2026": {
+        "point": 0.701,
+        "lo": 0.6672,
+        "hi": 0.7308,
+        "n": 10880,
+        "pos": 312
+      }
+    },
+    "disease_progression": {
+      "2023": {
+        "point": 0.7165,
+        "lo": 0.6954,
+        "hi": 0.7365,
+        "n": 11418,
+        "pos": 520
+      },
+      "2024": {
+        "point": 0.6941,
+        "lo": 0.6707,
+        "hi": 0.7163,
+        "n": 11163,
+        "pos": 457
+      },
+      "2025": {
+        "point": 0.6794,
+        "lo": 0.6534,
+        "hi": 0.7037,
+        "n": 13533,
+        "pos": 396
+      },
+      "2026": {
+        "point": 0.6846,
+        "lo": 0.6543,
+        "hi": 0.7152,
+        "n": 10880,
+        "pos": 233
+      }
+    },
+    "neoplasm_progression": {
+      "2023": {
+        "point": 0.7947,
+        "lo": 0.776,
+        "hi": 0.814,
+        "n": 11418,
+        "pos": 549
+      },
+      "2024": {
+        "point": 0.7622,
+        "lo": 0.7444,
+        "hi": 0.7795,
+        "n": 11163,
+        "pos": 657
+      },
+      "2025": {
+        "point": 0.6708,
+        "lo": 0.6531,
+        "hi": 0.6874,
+        "n": 13533,
+        "pos": 782
+      },
+      "2026": {
+        "point": 0.6924,
+        "lo": 0.671,
+        "hi": 0.7103,
+        "n": 10880,
+        "pos": 624
+      }
+    },
+    "ir_colitis": {
+      "2023": {
+        "point": 0.6622,
+        "lo": 0.6356,
+        "hi": 0.6898,
+        "n": 11418,
+        "pos": 451
+      },
+      "2024": {
+        "point": 0.7108,
+        "lo": 0.6841,
+        "hi": 0.7371,
+        "n": 11163,
+        "pos": 492
+      },
+      "2025": {
+        "point": 0.6645,
+        "lo": 0.6394,
+        "hi": 0.6906,
+        "n": 13533,
+        "pos": 572
+      },
+      "2026": {
+        "point": 0.6938,
+        "lo": 0.668,
+        "hi": 0.7182,
+        "n": 10880,
+        "pos": 492
+      }
+    },
+    "ir_pneumonitis": {
+      "2023": {
+        "point": 0.6564,
+        "lo": 0.6217,
+        "hi": 0.6917,
+        "n": 11418,
+        "pos": 264
+      },
+      "2024": {
+        "point": 0.6627,
+        "lo": 0.63,
+        "hi": 0.6931,
+        "n": 11163,
+        "pos": 335
+      },
+      "2025": {
+        "point": 0.6409,
+        "lo": 0.605,
+        "hi": 0.6751,
+        "n": 13533,
+        "pos": 309
+      },
+      "2026": {
+        "point": 0.6555,
+        "lo": 0.6179,
+        "hi": 0.6938,
+        "n": 10880,
+        "pos": 263
+      }
+    },
+    "ir_hepatitis": {
+      "2023": {
+        "point": 0.6491,
+        "lo": 0.6173,
+        "hi": 0.6825,
+        "n": 11418,
+        "pos": 307
+      },
+      "2024": {
+        "point": 0.6992,
+        "lo": 0.6676,
+        "hi": 0.7313,
+        "n": 11163,
+        "pos": 336
+      },
+      "2025": {
+        "point": 0.6138,
+        "lo": 0.5824,
+        "hi": 0.6466,
+        "n": 13533,
+        "pos": 367
+      },
+      "2026": {
+        "point": 0.6921,
+        "lo": 0.6611,
+        "hi": 0.7189,
+        "n": 10880,
+        "pos": 336
+      }
+    },
+    "ir_thyroiditis": {
+      "2023": {
+        "point": 0.7593,
+        "lo": 0.7406,
+        "hi": 0.7759,
+        "n": 11418,
+        "pos": 619
+      },
+      "2024": {
+        "point": 0.7462,
+        "lo": 0.7271,
+        "hi": 0.7645,
+        "n": 11163,
+        "pos": 693
+      },
+      "2025": {
+        "point": 0.7466,
+        "lo": 0.7288,
+        "hi": 0.764,
+        "n": 13533,
+        "pos": 700
+      },
+      "2026": {
+        "point": 0.7627,
+        "lo": 0.7427,
+        "hi": 0.7821,
+        "n": 10880,
+        "pos": 565
+      }
+    },
+    "infection": {
+      "2023": {
+        "point": 0.7282,
+        "lo": 0.7073,
+        "hi": 0.7479,
+        "n": 11418,
+        "pos": 652
+      },
+      "2024": {
+        "point": 0.7096,
+        "lo": 0.6904,
+        "hi": 0.7306,
+        "n": 11163,
+        "pos": 602
+      },
+      "2025": {
+        "point": 0.7481,
+        "lo": 0.7281,
+        "hi": 0.7651,
+        "n": 13533,
+        "pos": 619
+      },
+      "2026": {
+        "point": 0.762,
+        "lo": 0.7396,
+        "hi": 0.7816,
+        "n": 10880,
+        "pos": 520
+      }
+    },
+    "hyperglycemia": {
+      "2023": {
+        "point": 0.6868,
+        "lo": 0.6516,
+        "hi": 0.7213,
+        "n": 11418,
+        "pos": 234
+      },
+      "2024": {
+        "point": 0.6467,
+        "lo": 0.6082,
+        "hi": 0.6835,
+        "n": 11163,
+        "pos": 230
+      },
+      "2025": {
+        "point": 0.6424,
+        "lo": 0.6055,
+        "hi": 0.6805,
+        "n": 13533,
+        "pos": 264
+      },
+      "2026": {
+        "point": 0.6112,
+        "lo": 0.5704,
+        "hi": 0.653,
+        "n": 10880,
+        "pos": 203
+      }
+    },
+    "adrenal_insufficiency": {
+      "2023": {
+        "point": 0.6601,
+        "lo": 0.6186,
+        "hi": 0.6984,
+        "n": 11418,
+        "pos": 199
+      },
+      "2024": {
+        "point": 0.6476,
+        "lo": 0.6092,
+        "hi": 0.6863,
+        "n": 11163,
+        "pos": 221
+      },
+      "2025": {
+        "point": 0.662,
+        "lo": 0.6286,
+        "hi": 0.6944,
+        "n": 13533,
+        "pos": 300
+      },
+      "2026": {
+        "point": 0.6708,
+        "lo": 0.6343,
+        "hi": 0.7032,
+        "n": 10880,
+        "pos": 228
+      }
+    },
+    "death": {
+      "2023": {
+        "point": 0.7153,
+        "lo": 0.6964,
+        "hi": 0.7351,
+        "n": 11418,
+        "pos": 651
+      },
+      "2024": {
+        "point": 0.644,
+        "lo": 0.6213,
+        "hi": 0.6664,
+        "n": 11163,
+        "pos": 626
+      },
+      "2025": {
+        "point": 0.653,
+        "lo": 0.6365,
+        "hi": 0.6683,
+        "n": 13533,
+        "pos": 1044
+      },
+      "2026": {
+        "point": 0.6383,
+        "lo": 0.6219,
+        "hi": 0.655,
+        "n": 10880,
+        "pos": 1117
+      }
+    }
+  },
+  "spread_across_test_years": {
+    "drug_ineffective": {
+      "years": 4,
+      "min": 0.701,
+      "max": 0.7334,
+      "range": 0.0324,
+      "overall": 0.7203
+    },
+    "disease_progression": {
+      "years": 4,
+      "min": 0.6794,
+      "max": 0.7165,
+      "range": 0.0371,
+      "overall": 0.6956
+    },
+    "neoplasm_progression": {
+      "years": 4,
+      "min": 0.6708,
+      "max": 0.7947,
+      "range": 0.1239,
+      "overall": 0.7285
+    },
+    "ir_colitis": {
+      "years": 4,
+      "min": 0.6622,
+      "max": 0.7108,
+      "range": 0.0486,
+      "overall": 0.6819
+    },
+    "ir_pneumonitis": {
+      "years": 4,
+      "min": 0.6409,
+      "max": 0.6627,
+      "range": 0.0218,
+      "overall": 0.6547
+    },
+    "ir_hepatitis": {
+      "years": 4,
+      "min": 0.6138,
+      "max": 0.6992,
+      "range": 0.0854,
+      "overall": 0.6626
+    },
+    "ir_thyroiditis": {
+      "years": 4,
+      "min": 0.7462,
+      "max": 0.7627,
+      "range": 0.0165,
+      "overall": 0.7537
+    },
+    "infection": {
+      "years": 4,
+      "min": 0.7096,
+      "max": 0.762,
+      "range": 0.0524,
+      "overall": 0.7378
+    },
+    "hyperglycemia": {
+      "years": 4,
+      "min": 0.6112,
+      "max": 0.6868,
+      "range": 0.0756,
+      "overall": 0.6478
+    },
+    "adrenal_insufficiency": {
+      "years": 4,
+      "min": 0.6476,
+      "max": 0.6708,
+      "range": 0.0232,
+      "overall": 0.6579
+    },
+    "death": {
+      "years": 4,
+      "min": 0.6383,
+      "max": 0.7153,
+      "range": 0.077,
+      "overall": 0.6619
+    }
+  },
+  "bootstrap": {
+    "B": 1000,
+    "seed": 42,
+    "method": "percentile bootstrap of frozen test predictions within calendar-year stratum (rank-based AUC)"
+  }
+}

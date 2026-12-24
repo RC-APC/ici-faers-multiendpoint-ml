@@ -13,7 +13,7 @@
     "overall": "top tertile vs bottom tertile of model-predicted probability in the temporal test set",
     "stratum_C": "top half vs bottom half (median split) of model-predicted probability within stratum C",
     "strata_AB": "top half vs bottom half (median split) of model-predicted probability within stratum A or B",
-    "interpretation": "observed endpoint prevalence in each predicted-risk band; exploratory risk-phenotype evidence, NOT patient-level calibrated risk"
+    "interpretation": "observed endpoint prevalence in each predicted-score group; exploratory score-group evidence, NOT patient-level calibrated risk"
   },
   "endpoints": {
     "drug_ineffective": {

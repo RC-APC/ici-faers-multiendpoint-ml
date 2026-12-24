@@ -84,7 +84,7 @@ def main():
     n_sig10 = sum(1 for t in sub if pairs[t]["p_holm_vs_primary10"] < 0.05)
     out = {
         "analysis": "paired bootstrap endpoint-to-endpoint ROC-AUC comparisons with Holm-Bonferroni control",
-        "matching": "exact MedDRA Preferred Term names (v17.0), no substring matching",
+        "matching": "exact MedDRA Preferred Term strings returned in openFDA reactionmeddrapt, no substring matching",
         "test_n": int(n),
         "B": B, "seed": SEED,
         "resampling": "paired nonparametric bootstrap of test reports (common index draw across all 11 endpoints, preserving joint label/score dependence)",

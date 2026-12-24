@@ -830,6 +830,6 @@
     "n_B_pos": 474,
     "verdict": "SUPPORTED (CI lower bound > 0); >=0.05 magnitude supported"
   },
-  "endpoint_definitions": "exact MedDRA v17.0 Preferred Term names (reactionmeddrapt); see exact_endpoint_results.json",
+  "endpoint_definitions": "exact MedDRA Preferred Term strings returned in openFDA reactionmeddrapt (mixed reporter-assigned versions); see exact_endpoint_results.json",
   "matching": "exact MedDRA Preferred Term name equality (case-insensitive, trimmed); no substring matching"
 }

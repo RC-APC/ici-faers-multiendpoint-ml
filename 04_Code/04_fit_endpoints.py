@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Exact MedDRA Preferred-Term (v17.0) full endpoint analysis: 11 endpoints, HGB and logistic-regression comparators, SHAP values and 2,000-replicate stratified bootstrap CIs."""
+"""Exact MedDRA Preferred-Term (openFDA PT strings) full endpoint analysis: 11 endpoints, HGB and logistic-regression comparators, SHAP values and 2,000-replicate stratified bootstrap CIs."""
 import os, json, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 import numpy as np
@@ -15,7 +15,7 @@ OUT_NPZ = os.path.join(BASE, "04_Code", "exact_endpoint_artifacts.npz")
 OUT_PRED = os.path.join(BASE, "04_Code", "endpoint_test_predictions.npz")
 B, SEED = 2000, 42
 
-# Canonical exact MedDRA Preferred Term dictionaries (v17.0 reactionmeddrapt names)
+# Canonical exact MedDRA Preferred Term dictionaries (openFDA reactionmeddrapt strings; mixed reporter-assigned versions)
 ENDPOINTS = {
  'drug_ineffective': ('efficacy', ['Drug ineffective','Drug ineffective for unapproved indication']),
  'disease_progression': ('efficacy', ['Disease progression']),
@@ -115,7 +115,7 @@ print('PRIMARY label identical to frozen:', bool(np.array_equal(Y['drug_ineffect
 
 res = {'analysis': 'Exact-MedDRA-PT full endpoint analysis',
        'matching': 'exact MedDRA Preferred Term name equality (case-insensitive, trimmed); no substring matching',
-       'meddra_version': '17.0 (openFDA reactionmeddraversionpt)',
+       'meddra_versioning': 'reporter-assigned reactionmeddraversionpt (mixed versions); exact PT string matching',
        'primary_endpoint': 'drug_ineffective',
        'bootstrap': {'B': B, 'seed': SEED, 'method': 'stratified percentile bootstrap of frozen test predictions; roc_auc_score recomputed on each resample'},
        'n_features': len(FEATS), 'features': FEATS,

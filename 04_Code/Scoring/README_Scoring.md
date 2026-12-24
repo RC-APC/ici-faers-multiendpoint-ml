@@ -2,7 +2,7 @@
 
 This directory contains a deployable scorer that applies the 11 frozen
 endpoint classifiers to a new report. It does **not** change any frozen
-analysis result; it only packages the models for reuse.
+result; it only packages the models for reuse.
 
 ## Files
 
@@ -63,13 +63,13 @@ These are **report-level co-reporting classifiers** trained on FAERS
 spontaneous reports. The output is the probability that a *report* with these
 characteristics co-reports the outcome term — **not** the probability that a
 real patient will experience the outcome, and not a calibrated individual
-patient risk. The fixed risk bands are exploratory risk-phenotype evidence
+individual patient risk. The fixed score groups are exploratory risk-phenotype evidence
 (Supplemental Material 7); exposure timing is not verified and reverse causation for
 irAE terms is possible. The models are not for clinical decision-making.
 
 ## Reproducibility
 
-Rebuild the bundle with `build_score_models.py` (in `04_Code/Scoring/`).
+Rebuild the bundle with `build_score_models.py` (in the package `04_Code/`), built from `04_fit_endpoints.py`.
 It retrains with seed 42 and the frozen hyperparameters, and asserts that every
 model's test-set predictions are bit-identical to the frozen
 `endpoint_test_predictions.npz`.

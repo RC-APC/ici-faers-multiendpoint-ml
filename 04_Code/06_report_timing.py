@@ -114,12 +114,12 @@ def main():
                        'by_group':by_group}
     json.dump({'audit':audit, 'endpoints':results,
                'definition':('ttr = receivedate - earliest ICI drugstartdate; report-timing proxy, NOT time to AE onset; '
-                             'exact MedDRA PT endpoint labels (v17.0)')},
+                             'exact MedDRA PT endpoint labels (openFDA PT strings)')},
               open(OUT,'w',encoding='utf-8'), indent=2, ensure_ascii=False)
     print('WROTE', OUT, flush=True)
     for ep in ['drug_ineffective','disease_progression','neoplasm_progression','ir_colitis','ir_pneumonitis','ir_hepatitis','ir_thyroiditis','infection','death']:
         v = results[ep]
-        print('%-22s early %.3f late %.3f RR %s %s' % (ep, v['early_le90']['rate'], v['late_gt90']['rate'], v['early_vs_late_rr'], v['rr_ci']))
+        print('%-22s early %.3f late %.3f OPR %s %s' % (ep, v['early_le90']['rate'], v['late_gt90']['rate'], v['early_vs_late_rr'], v['rr_ci']))
 
 if __name__ == '__main__':
     main()

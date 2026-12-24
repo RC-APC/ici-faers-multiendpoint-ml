@@ -1,6 +1,6 @@
 {
   "analysis": "paired bootstrap endpoint-to-endpoint ROC-AUC comparisons with Holm-Bonferroni control",
-  "matching": "exact MedDRA Preferred Term names (v17.0), no substring matching",
+  "matching": "exact MedDRA Preferred Term strings returned in openFDA reactionmeddrapt, no substring matching",
   "test_n": 46994,
   "B": 2000,
   "seed": 42,

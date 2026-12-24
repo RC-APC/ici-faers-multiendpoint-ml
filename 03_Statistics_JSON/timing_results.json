@@ -1095,5 +1095,5 @@
       }
     }
   },
-  "definition": "ttr = receivedate - earliest ICI drugstartdate; report-timing proxy, NOT time to AE onset; exact MedDRA PT endpoint labels (v17.0)"
+  "definition": "ttr = receivedate - earliest ICI drugstartdate; report-timing proxy, NOT time to AE onset; exact MedDRA PT endpoint labels (openFDA PT strings)"
 }

@@ -31,7 +31,7 @@ AGE_MEDIAN = 64.0
 ENDPOINTS = ['drug_ineffective','disease_progression','neoplasm_progression',
              'ir_colitis','ir_pneumonitis','ir_hepatitis','ir_thyroiditis',
              'infection','hyperglycemia','adrenal_insufficiency','death']
-# Exact MedDRA v17.0 Preferred-Term dictionaries (no substring matching)
+# Exact MedDRA Preferred-Term dictionaries (openFDA PT strings) (no substring matching)
 EXD = json.load(open(os.path.join(PKG, '03_Statistics_JSON', 'exact_endpoint_results.json'), encoding='utf-8'))
 TERMS = {ep: EXD['endpoint_dictionary'][ep]['meddra_pt'] for ep in ENDPOINTS}
 TERMSETS = {ep: set(t.lower().strip(' .') for t in terms) for ep, terms in TERMS.items()}

@@ -92,4 +92,54 @@ ax.text(0.015, 0.97, f"B − A difference {H1['delta']:.3f} (95% CI {H1['lo']:.3
 fig.tight_layout()
 fig.savefig(OUT + '/Figure_4_stratified_auc.png', dpi=220, bbox_inches='tight', facecolor='white')
 plt.close(fig)
-print("Figures 2-4 regenerated")
+# Figure 5: reporting-complexity ablation (primary endpoint)
+RF = json.load(open(BASE + "/03_Statistics_JSON/reporting_free_model_results.json", encoding="utf-8"))["variants"]
+order5 = ["M0_full_28", "M1_drop_n_ae_27", "M1b_drop_n_drugs_only_27",
+          "M1c_drop_year_only_27", "M2_drop_n_ae_n_drugs_26", "M3_patient_prescription_only_25"]
+short5 = {"M0_full_28": "M0  Full (28 features)",
+          "M1_drop_n_ae_27": "M1  Drop n_ae",
+          "M1b_drop_n_drugs_only_27": "M1b  Drop n_drugs",
+          "M1c_drop_year_only_27": "M1c  Drop year",
+          "M2_drop_n_ae_n_drugs_26": "M2  Drop n_ae + n_drugs",
+          "M3_patient_prescription_only_25": "M3  Drop n_ae + n_drugs + year"}
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 5.6), gridspec_kw={"width_ratios": [1.15, 1]})
+for i, k in enumerate(order5):
+    d = RF[k]; a = d["roc_auc"]; y = len(order5) - 1 - i
+    c = "#C0392B" if k.startswith("M2") or k.startswith("M3") else ("#E67E22" if k.startswith("M1b") else "#2C3E50")
+    ax1.plot([a["lo"], a["hi"]], [y, y], color=c, lw=1.8, zorder=2)
+    ax1.plot(a["point"], y, "o", color=c, ms=7, zorder=3)
+    delta = d["delta_vs_M0"]["delta"]
+    dtxt = "reference" if i == 0 else f"{delta:+.3f}"
+    ax1.text(0.785, y, f"{a['point']:.3f} ({a['lo']:.3f}–{a['hi']:.3f})  Δ {dtxt}",
+             ha="right", va="center", fontsize=8.3, color="#2C3E50")
+ax1.set_yticks(range(len(order5)))
+ax1.set_yticklabels([short5[k] for k in order5][::-1], fontsize=9)
+ax1.axvline(0.7203, color="#BDC3C7", ls="--", lw=1)
+ax1.set_xlim(0.60, 0.80); ax1.set_ylim(-0.6, len(order5) - 0.4)
+ax1.set_xlabel("Temporal-test ROC-AUC (bootstrap 95% CI)")
+ax1.set_title("A  Overall discrimination by feature-removal variant", fontsize=10.5, weight="bold", loc="left")
+ax1.grid(axis="x", alpha=.15)
+
+xs5 = [k.split("_")[0] for k in order5]
+for g, col, name in [("A", "#95A5A6", "A: no GC co-report"),
+                     ("B", "#E67E22", "B: GC co-report, no chronic-immune indicators"),
+                     ("C", "#C0392B", "C: GC co-report with chronic-immune indicators")]:
+    pts5 = [RF[k]["strata_auc"][g]["point"] for k in order5]
+    ax2.plot(range(len(order5)), pts5, "-o", color=col, lw=1.7, ms=6, label=name, zorder=3)
+ax2.set_xticks(range(len(order5))); ax2.set_xticklabels(xs5, fontsize=9)
+ax2.axhline(0.5, color="#BDC3C7", ls="--", lw=1)
+ax2.set_ylim(0.50, 0.82); ax2.set_ylabel("Stratum-specific ROC-AUC")
+ax2.set_xlabel("Feature-removal variant (M0–M3 as in panel A)")
+ax2.set_title("B  GC-reporting strata and H1 (B − A)", fontsize=10.5, weight="bold", loc="left")
+ax2.grid(axis="y", alpha=.15)
+h0 = RF["M0_full_28"]["H1_B_minus_A"]; h2 = RF["M2_drop_n_ae_n_drugs_26"]["H1_B_minus_A"]
+ax2.text(0.02, 0.97, f"H1 (B − A): M0 {h0['delta']:.3f} → M2 {h2['delta']:.3f}",
+         transform=ax2.transAxes, ha="left", va="top", fontsize=8.6,
+         bbox=dict(boxstyle="round,pad=.3", fc="#FDFEFE", ec="#BDC3C7"))
+ax2.legend(loc="lower left", fontsize=7.8, frameon=True, facecolor="white", framealpha=.95)
+fig.suptitle("Reporting-complexity ablation — primary endpoint (drug ineffectiveness)",
+             fontsize=12.5, weight="bold", ha="left", x=0.015, y=0.995)
+fig.tight_layout(rect=(0, 0, 1, 0.955))
+fig.savefig(OUT + "/Figure_5_reporting_complexity_ablation.png", dpi=220, bbox_inches="tight", facecolor="white")
+plt.close(fig)
+print("Figures 2-5 regenerated")

@@ -1,7 +1,7 @@
 {
   "analysis": "Exact-MedDRA-PT full endpoint analysis",
   "matching": "exact MedDRA Preferred Term name equality (case-insensitive, trimmed); no substring matching",
-  "meddra_version": "17.0 (openFDA reactionmeddraversionpt)",
+  "meddra_versioning": "reporter-assigned reactionmeddraversionpt (mixed versions across extract, approx. 21.1-29.0); exact PT string matching without cross-version remapping",
   "primary_endpoint": "drug_ineffective",
   "bootstrap": {
     "B": 2000,
