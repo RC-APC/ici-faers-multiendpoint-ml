@@ -41,8 +41,7 @@ ax.set_xlabel('ROC-AUC on temporal holdout (2023–Sep 2026), bootstrap 95% CI')
 ax.set_yticks([]); ax.grid(axis="x", alpha=.15)
 fig.legend(handles=[Patch(color=FAM_COLOR[k], label=FAM_LABEL[k]) for k in ['efficacy', 'irae', 'toxicity', 'reference']],
            loc="lower center", bbox_to_anchor=(0.5, 0.005), ncol=4, fontsize=8.5, frameon=False)
-fig.text(0.02, 0.985, 'Temporal-test discrimination across 11 report-level endpoints', fontsize=12, weight="bold", ha="left", va="top")
-fig.tight_layout(rect=(0, 0.055, 1, 0.955))
+fig.tight_layout(rect=(0, 0.055, 1, 1))
 fig.savefig(OUT + '/Figure_2_endpoint_roc_auc.png', dpi=220, bbox_inches='tight', facecolor='white')
 plt.close(fig)
 
@@ -61,7 +60,6 @@ NICE = {'n_ae': 'number of AE terms', 'year': 'calendar year', 'n_drugs': 'numbe
 ax.set_yticks(range(len(names)))
 ax.set_yticklabels([NICE.get(n, n.replace('gc_', 'GC: ').replace('ici_', 'ICI: ').replace('_', ' ')) for n in names], fontsize=9)
 ax.set_xlabel('mean |SHAP value|')
-ax.set_title('Feature importance — primary endpoint (drug ineffectiveness)', fontsize=11, weight="bold", loc="left")
 ax.grid(axis="x", alpha=.15)
 fig.tight_layout()
 fig.savefig(OUT + '/Figure_3_SHAP_importance.png', dpi=220, bbox_inches='tight', facecolor='white')
@@ -85,7 +83,6 @@ ax.set_xticks(range(len(xs))); ax.set_xticklabels(xs, fontsize=9)
 ax.set_ylim(0.5, max(ys[i] + his[i] for i in range(len(ys))) + 0.09)
 ax.set_ylabel('ROC-AUC (bootstrap 95% CI)')
 ax.grid(axis="y", alpha=.15)
-ax.set_title('Primary endpoint by GC-reporting stratum', fontsize=11.5, weight="bold", loc="left")
 ax.text(0.015, 0.97, f"B − A difference {H1['delta']:.3f} (95% CI {H1['lo']:.3f}–{H1['hi']:.3f})",
         transform=ax.transAxes, ha="left", va="top", fontsize=9,
         bbox=dict(boxstyle="round,pad=.3", fc="#FDFEFE", ec="#BDC3C7"))
@@ -102,7 +99,7 @@ short5 = {"M0_full_28": "M0  Full (28 features)",
           "M1c_drop_year_only_27": "M1c  Drop year",
           "M2_drop_n_ae_n_drugs_26": "M2  Drop n_ae + n_drugs",
           "M3_patient_prescription_only_25": "M3  Drop n_ae + n_drugs + year"}
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 5.6), gridspec_kw={"width_ratios": [1.15, 1]})
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5.6), gridspec_kw={"width_ratios": [1.35, 1]})
 for i, k in enumerate(order5):
     d = RF[k]; a = d["roc_auc"]; y = len(order5) - 1 - i
     c = "#C0392B" if k.startswith("M2") or k.startswith("M3") else ("#E67E22" if k.startswith("M1b") else "#2C3E50")
@@ -110,12 +107,12 @@ for i, k in enumerate(order5):
     ax1.plot(a["point"], y, "o", color=c, ms=7, zorder=3)
     delta = d["delta_vs_M0"]["delta"]
     dtxt = "reference" if i == 0 else f"{delta:+.3f}"
-    ax1.text(0.785, y, f"{a['point']:.3f} ({a['lo']:.3f}–{a['hi']:.3f})  Δ {dtxt}",
+    ax1.text(0.925, y, f"{a['point']:.3f} ({a['lo']:.3f}–{a['hi']:.3f})  Δ {dtxt}",
              ha="right", va="center", fontsize=8.3, color="#2C3E50")
 ax1.set_yticks(range(len(order5)))
 ax1.set_yticklabels([short5[k] for k in order5][::-1], fontsize=9)
 ax1.axvline(0.7203, color="#BDC3C7", ls="--", lw=1)
-ax1.set_xlim(0.60, 0.80); ax1.set_ylim(-0.6, len(order5) - 0.4)
+ax1.set_xlim(0.60, 0.93); ax1.set_ylim(-0.6, len(order5) - 0.4)
 ax1.set_xlabel("Temporal-test ROC-AUC (bootstrap 95% CI)")
 ax1.set_title("A  Overall discrimination by feature-removal variant", fontsize=10.5, weight="bold", loc="left")
 ax1.grid(axis="x", alpha=.15)
@@ -137,9 +134,7 @@ ax2.text(0.02, 0.97, f"H1 (B − A): M0 {h0['delta']:.3f} → M2 {h2['delta']:.3
          transform=ax2.transAxes, ha="left", va="top", fontsize=8.6,
          bbox=dict(boxstyle="round,pad=.3", fc="#FDFEFE", ec="#BDC3C7"))
 ax2.legend(loc="lower left", fontsize=7.8, frameon=True, facecolor="white", framealpha=.95)
-fig.suptitle("Reporting-complexity ablation — primary endpoint (drug ineffectiveness)",
-             fontsize=12.5, weight="bold", ha="left", x=0.015, y=0.995)
-fig.tight_layout(rect=(0, 0, 1, 0.955))
+fig.tight_layout()
 fig.savefig(OUT + "/Figure_5_reporting_complexity_ablation.png", dpi=220, bbox_inches="tight", facecolor="white")
 plt.close(fig)
 print("Figures 2-5 regenerated")

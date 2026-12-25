@@ -84,9 +84,10 @@ def run_endpoint(ep_data):
     lr = make_lr(); lr.fit(X[tr], y[tr])
     plr = lr.predict_proba(X[te])[:, 1]
     entry['lr_auc'] = round(float(roc_auc_score(yte, plr)), 4)
-    # SHAP on temporal test sample (same convention as before)
+    # SHAP on a random 1,500-report subsample of the temporal test set
+    # te is an array of row indices (not a boolean mask); sample from te directly
     import shap
-    idx = np.random.default_rng(1).choice(np.where(te)[0], size=min(1500, int(len(te))), replace=False)
+    idx = np.random.default_rng(1).choice(te, size=min(1500, int(len(te))), replace=False)
     sv = np.asarray(shap.TreeExplainer(gb).shap_values(X[idx]))
     if sv.ndim == 3: sv = sv[:, :, 1]
     imp = np.abs(sv).mean(axis=0); order = np.argsort(-imp)[:8]
